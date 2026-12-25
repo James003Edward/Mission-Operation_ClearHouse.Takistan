@@ -1,0 +1,6860 @@
+version=11;
+class Mission
+{
+	addOns[]=
+	{
+		"cacharacters_e",
+		"camisc3",
+		"ca_modules_silvie",
+		"CA_Modules_Alice2",
+		"ca_missions_ambientcombat",
+		"ca_missions_firstaidsystem",
+		"ca_missions_battlefieldclearance",
+		"ca_missions_alternativeinjurysimulation",
+		"ca_modules_functions",
+		"ca_modules_pmc_simplefirstaid",
+		"caweapons_e",
+		"CAAir_E_AH6J",
+		"takistan",
+		"CAWheeled_E_ATV",
+		"camisc_e",
+		"cawheeled_e_hmmwv",
+		"ca_modules_marta",
+		"ca_missions_secops",
+		"caweapons_ammoboxes",
+		"caweapons_e_ammoboxes",
+		"cacharacters_acr",
+		"ca_communityconfigurationproject_e_editor_madeallbackpacksavailableempty",
+		"camp_armory_misc_loudspeakers",
+		"CAWheeled_E",
+		"cacharacters2",
+		"caair_e_ch_47f",
+		"CAA10",
+		"CAAir",
+		"BI_SRRS",
+		"camisc_e_wf",
+		"casigns_e",
+		"CAWheeled2_BTR90",
+		"CATracked",
+		"CATracked2_T90",
+		"CAAir2_UH1Y",
+		"kyo_mh47e"
+	};
+	addOnsAuto[]=
+	{
+		"cacharacters_e",
+		"CAAir_E_AH6J",
+		"ca_modules_silvie",
+		"kyo_mh47e",
+		"ca_missions_ambientcombat",
+		"ca_modules_marta",
+		"ca_missions_secops",
+		"cacharacters2",
+		"ca_missions_alternativeinjurysimulation",
+		"ca_missions_firstaidsystem",
+		"BI_SRRS",
+		"ca_missions_battlefieldclearance",
+		"ca_modules_functions",
+		"CA_Modules_Alice2",
+		"camisc3",
+		"CAWheeled_E_ATV",
+		"cawheeled_e_hmmwv",
+		"caweapons_ammoboxes",
+		"camisc_e",
+		"camp_armory_misc_loudspeakers",
+		"CAA10",
+		"CAAir",
+		"CAAir2_UH1Y",
+		"caweapons_e",
+		"camisc_e_wf",
+		"casigns_e",
+		"CAWheeled_E",
+		"takistan"
+	};
+	randomSeed=8713767;
+	class Intel
+	{
+		briefingName="Mission-Operation_CleanHouse";
+		briefingDescription="Eradicate Taliban!";
+		resistanceWest=0;
+		startWeather=0.99772745;
+		startFog=0.16975126;
+		forecastWeather=0.62695754;
+		forecastFog=0.00093890238;
+		year=2020;
+		month=7;
+		day=25;
+		hour=4;
+		minute=0;
+	};
+	class Groups
+	{
+		items=56;
+		class Item0
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10066.001,346.24771,2355.3191};
+					id=2;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10069.001,346.26334,2350.3191};
+					id=3;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10071.001,346.33691,2350.3191};
+					id=4;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10073.001,346.41052,2350.3191};
+					id=5;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10066.001,346.24771,2355.3191};
+					id=2;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item1
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={9898.9805,336.93152,2289.3428};
+					azimut=-97.270744;
+					id=6;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={9903.5586,337.51767,2292.9497};
+					azimut=-97.270744;
+					id=7;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={9903.3096,337.55396,2294.9348};
+					azimut=-97.270744;
+					id=8;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={9903.0557,337.60355,2296.9165};
+					azimut=-97.270744;
+					id=9;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={9898.9805,336.93152,2289.3428};
+					id=6;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item2
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10278.401,354.42508,2323.6873};
+					azimut=165.19518;
+					id=10;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10274.224,354.18747,2327.7546};
+					azimut=165.19518;
+					id=11;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10272.29,354.02475,2327.2437};
+					azimut=165.19518;
+					id=12;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10270.357,353.86523,2326.7332};
+					azimut=165.19518;
+					id=13;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10278.401,354.42508,2323.6873};
+					id=10;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item3
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10213.089,355.53503,2440.0198};
+					id=14;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10216.089,355.23026,2435.0198};
+					id=15;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10218.089,355.24304,2435.0198};
+					id=16;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10220.089,355.27084,2435.0198};
+					id=17;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10213.089,355.53503,2440.0198};
+					id=14;
+					type="SAD";
+					combatMode="RED";
+					combat="COMBAT";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item4
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10044.733,343.06909,2243.8796};
+					azimut=-159.29898;
+					id=18;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10043.694,343.21609,2249.616};
+					azimut=-159.29898;
+					id=19;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10041.826,343.37616,2250.3247};
+					azimut=-159.29898;
+					id=20;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10039.956,343.54538,2251.0298};
+					azimut=-159.29898;
+					id=21;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10044.733,343.06909,2243.8796};
+					id=18;
+					type="SAD";
+					combatMode="RED";
+					combat="COMBAT";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item5
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=2;
+				class Item0
+				{
+					position[]={8262.79,296.03955,1800.1218};
+					azimut=30;
+					special="NONE";
+					id=0;
+					side="WEST";
+					vehicle="AH6J_EP1";
+					player="PLAY CDG";
+					leader=1;
+					lock="UNLOCKED";
+					rank="LIEUTENANT";
+					skill=1;
+					text="Echo1_AH6J_1";
+					init="(driver this) setIdentity ""Echo1_1""; Echo1 = group this; this flyinheight 45;  Echo1_AH6J_1 engineOn false; this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[Echo1_hPad1],1,false,true,"""",""(alive _target)""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],6,false,true,"""",""_this in _target""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],5,false,true,"""",""""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Fired"",{(_this select 0) setVehicleAmmo 1}]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+					description="ODA Echo 1-1";
+					synchronizations[]={196,195};
+				};
+				class Item1
+				{
+					position[]={8222.5811,296.03387,1775.8578};
+					azimut=30;
+					special="NONE";
+					id=1;
+					side="WEST";
+					vehicle="AH6J_EP1";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="SERGEANT";
+					skill=1;
+					text="Echo1_AH6J_2";
+					init="(driver this) setIdentity ""Echo1_2""; this flyinheight 40; Echo1_AH6J_2 engineOn false; this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[Echo1_hPad2],1,false,true,"""",""(alive _target)""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],6,false,true,"""",""_this in _target""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],5,false,true,"""",""""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Fired"",{(_this select 0) setVehicleAmmo 1}]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+					description="Echo 1-2";
+				};
+			};
+			class Waypoints
+			{
+				items=9;
+				class Item0
+				{
+					position[]={8263.6172,296.03821,1800.4932};
+					combat="AWARE";
+					expActiv="Echo1_AH6J_1 land ""land""; if (isEngineOn Echo1_AH6J_1) then { Echo1_AH6J_1 engineOn false; (driver Echo1_AH6J_1) action [""engineOff"", Echo1_AH6J_1];}; Echo1_AH6J_2 land ""land""; if (isEngineOn Echo1_AH6J_2) then { Echo1_AH6J_2 engineOn false; (driver Echo1_AH6J_2) action [""engineOff"", Echo1_AH6J_2];};";
+					synchronizations[]={15};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={10206.229,362.68423,2548.1511};
+					combatMode="RED";
+					formation="ECH RIGHT";
+					speed="NORMAL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={10715.287,395.42703,2559.7285};
+					combat="COMBAT";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={10111.733,345.61273,2325.3967};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={9872.9199,353.89014,2437.1355};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={10201.127,363.16922,2548.479};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={8350.6729,296.03821,1849.7681};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={8221.2725,296.03552,1774.7086};
+					type="GETOUT";
+					expActiv="Echo1_AH6J_1 land ""land""; Echo1_AH6J_2 land ""land""; _null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf"";";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item8
+				{
+					position[]={8167.2876,297.07663,2135.4604};
+					idStatic=126815;
+					idObject=-2059067553;
+					housePos=4;
+					combatMode="RED";
+					speed="LIMITED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item6
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8155.6055,294.11517,2158.9285};
+					azimut=-25.375563;
+					id=30;
+					side="LOGIC";
+					vehicle="SilvieManager";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+					init="this setvariable [""blackList"",[""Land_Mil_hangar_EP1"",""Land_Mil_ControlTower_EP1"",""Land_Mil_House_EP1"",""Land_Mil_Barracks_EP1"",""Land_Shed_M01_EP1"",""Land_Mil_Barracks_L_EP1"",""Land_Mil_Barracks_i_EP1"",""Land_Ind_Shed_02_EP1"",""Land_Mil_Repair_center_EP1"",""Land_Mil_Guardhouse_EP1"",""Land_vez""]];";
+				};
+			};
+		};
+		class Item7
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10173.497,351.54404,2366.1125};
+					id=32;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10176.497,348.01523,2361.1125};
+					id=33;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10178.497,348.05045,2361.1125};
+					id=34;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10180.497,351.77225,2361.1125};
+					id=35;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10173.497,351.54404,2366.1125};
+					id=32;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item8
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10327.226,356.20703,2385.3875};
+					id=36;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10330.226,356.34375,2380.3875};
+					id=37;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10332.226,356.39737,2380.3875};
+					id=38;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10334.226,356.44217,2380.3875};
+					id=39;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10327.226,356.20703,2385.3875};
+					id=36;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item9
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10238.609,354.56754,2401.1924};
+					id=40;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10241.609,354.56668,2396.1924};
+					id=41;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10243.609,354.74585,2396.1924};
+					id=42;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10245.609,354.8299,2396.1924};
+					id=43;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10238.609,354.56754,2401.1924};
+					id=40;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item10
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10233.985,362.89209,2551.1436};
+					id=44;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10236.985,362.62213,2546.1436};
+					id=45;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10238.985,362.6525,2546.1436};
+					id=46;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10240.985,362.68448,2546.1436};
+					id=47;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10233.985,362.89209,2551.1436};
+					id=44;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item11
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={9993.5625,342.73813,2296.3423};
+					id=48;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={9996.5625,342.70172,2291.3423};
+					id=49;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={9998.5625,342.82016,2291.3423};
+					id=50;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10000.563,342.95023,2291.3423};
+					id=51;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={9993.5625,342.73813,2296.3423};
+					id=48;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item12
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10101.444,345.12689,2299.4268};
+					id=52;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10104.444,344.93369,2294.4268};
+					id=53;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10106.444,344.90872,2294.4268};
+					id=54;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10108.444,344.8671,2294.4268};
+					id=55;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10101.444,345.12689,2299.4268};
+					id=52;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item13
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={9943,338.88992,2241.6636};
+					id=56;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={9946,338.84808,2236.6636};
+					id=57;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={9948,338.86407,2236.6636};
+					id=58;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={9950,338.88007,2236.6636};
+					id=59;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={9943,338.88992,2241.6636};
+					id=56;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item14
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={11040.872,483.91855,1571.0601};
+					id=60;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={11043.872,484.8623,1566.0601};
+					id=61;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={11045.872,485.06387,1566.0601};
+					id=62;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={11047.872,485.29303,1566.0601};
+					id=63;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={11040.872,483.91855,1571.0601};
+					id=60;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item15
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10709.162,381.84885,2346.6697};
+					azimut=-9.8994398;
+					id=64;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=1;
+					text="hvt1";
+					markers[]=
+					{
+						"hvt",
+						"hvt_1",
+						"hvt_2",
+						"hvt_3",
+						"hvt_4"
+					};
+					init="hvt=group this; {[_x] execVM ""008\targetMrkr.sqf""} forEach units group this; this addEventHandler[""killed"", {[_this select 0, _this select 1] execVM ""008\onKilled.sqf""}];";
+				};
+				class Item1
+				{
+					position[]={10712.977,382.27173,2342.2595};
+					azimut=-9.8994398;
+					id=65;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=1;
+					text="hvt2";
+					init="this addEventHandler[""killed"", {[_this select 0, _this select 1] execVM ""008\onKilled.sqf""}];";
+				};
+				class Item2
+				{
+					position[]={10714.95,382.48212,2342.6042};
+					azimut=-9.8994398;
+					id=66;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=1;
+					text="hvt3";
+					init="this addEventHandler[""killed"", {[_this select 0, _this select 1] execVM ""008\onKilled.sqf""}];";
+				};
+				class Item3
+				{
+					position[]={10716.92,382.70511,2342.9478};
+					azimut=-9.8994398;
+					id=67;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=1;
+					text="hvt4";
+					init="this addEventHandler[""killed"", {[_this select 0, _this select 1] execVM ""008\onKilled.sqf""}];";
+					synchronizations[]={67};
+				};
+			};
+			class Waypoints
+			{
+				items=2;
+				class Item0
+				{
+					position[]={10709.162,381.84885,2346.6697};
+					id=64;
+					combatMode="RED";
+					combat="AWARE";
+					synchronizations[]={27};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={10709.15,381.84464,2347.0315};
+					type="SAD";
+					combatMode="RED";
+					formation="ECH LEFT";
+					speed="NORMAL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item16
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={11016.831,405.65918,2483.2178};
+					id=68;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={11019.831,405.82001,2478.2178};
+					id=69;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={11021.831,405.98334,2478.2178};
+					id=70;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={11023.831,406.15295,2478.2178};
+					id=71;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={11016.831,405.65918,2483.2178};
+					id=68;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item17
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10144.091,419.12634,2828.6353};
+					id=72;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10147.091,417.80716,2823.6353};
+					id=73;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10149.091,417.63757,2823.6353};
+					id=74;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10151.091,417.50464,2823.6353};
+					id=75;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10144.091,419.12634,2828.6353};
+					id=72;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item18
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10342.413,384.16235,2610.5322};
+					id=76;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10345.413,384.26553,2605.5322};
+					id=77;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10347.413,384.76465,2605.5322};
+					id=78;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10349.413,385.26376,2605.5322};
+					id=79;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10342.413,384.16235,2610.5322};
+					id=76;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item19
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=4;
+				class Item0
+				{
+					position[]={10255.756,361.01654,2159.5667};
+					id=80;
+					side="EAST";
+					vehicle="TK_INS_Soldier_TL_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item1
+				{
+					position[]={10258.756,361.39505,2154.5667};
+					id=81;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="SERGEANT";
+					skill=0.46666664;
+				};
+				class Item2
+				{
+					position[]={10260.756,361.71512,2154.5667};
+					id=82;
+					side="EAST";
+					vehicle="TK_INS_Soldier_AT_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+				class Item3
+				{
+					position[]={10262.756,362.04407,2154.5667};
+					id=83;
+					side="EAST";
+					vehicle="TK_INS_Soldier_EP1";
+					rank="CORPORAL";
+					skill=0.33333331;
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={10255.756,361.01654,2159.5667};
+					id=80;
+					type="SAD";
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item20
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=3;
+				class Item0
+				{
+					position[]={8117.981,296.04001,1955.1992};
+					azimut=60;
+					special="NONE";
+					id=29;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					leader=1;
+					lock="UNLOCKED";
+					rank="CAPTAIN";
+					skill=1;
+					text="Kilo6_4_1";
+					init="this setIdentity ""Kilo6_4_1""; Kilo6_4 = group this; (group this) addVehicle MH47E_Kilo6_4; {_x disableAI ""MOVE""} forEach units group this; _null=[MH47E_Kilo6_4,group this] execVM ""008\assignToVehiclePos.sqf"";";
+					description="MH-47E Kilo 6-4_1";
+					synchronizations[]={196,195};
+				};
+				class Item1
+				{
+					position[]={8119.2275,296.04001,1954.3726};
+					azimut=60;
+					special="NONE";
+					id=170;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="LIEUTENANT";
+					skill=1;
+					text="Kilo6_4_2";
+					init="this setIdentity ""Kilo6_4_2""; Kilo6_4 = group this;";
+					description="MH-47E Kilo 6-4_2";
+				};
+				class Item2
+				{
+					position[]={8120.3892,296.04001,1953.5463};
+					azimut=60;
+					special="NONE";
+					id=171;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="SERGEANT";
+					skill=1;
+					text="Kilo6_4_3";
+					init="this setIdentity ""Kilo6_4_3""; Kilo6_4 = group this;";
+					description="MH-47E Kilo 6-4_3";
+				};
+			};
+			class Waypoints
+			{
+				items=9;
+				class Item0
+				{
+					position[]={8104.5586,296.04001,1947.4956};
+					type="LOAD";
+					combatMode="YELLOW";
+					speed="LIMITED";
+					combat="CARELESS";
+					synchronizations[]={0,12};
+					class Effects
+					{
+					};
+					timeoutMin=16;
+					timeoutMid=16;
+					timeoutMax=16;
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8419.7451,298.12918,2128.906};
+					combatMode="YELLOW";
+					speed="LIMITED";
+					combat="CARELESS";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={10069.921,344.41455,2210.5132};
+					combat="CARELESS";
+					expActiv="{commandGetOut [_x]} forEach units (group this);";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={10119.017,342.70221,2243.4128};
+					id=28;
+					type="TR UNLOAD";
+					speed="NORMAL";
+					combat="AWARE";
+					expActiv="(driver vehicle this) setBehaviour ""CARELESS""; ";
+					synchronizations[]={9};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={8221.1826,296.04001,1850.0775};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={8104.5859,296.04001,1946.5065};
+					type="GETOUT";
+					speed="LIMITED";
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf"";";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={8188.8276,296.04001,2022.7377};
+					type="LEADER";
+					speed="LIMITED";
+					combat="AWARE";
+					synchronizations[]={10,18};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={8220.0488,296.04001,2052.8877};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item8
+				{
+					position[]={8181.4512,297.24536,2142.2373};
+					idStatic=126829;
+					idObject=-2059067539;
+					housePos=4;
+					combatMode="RED";
+					formation="FILE";
+					speed="LIMITED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item21
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=6;
+				class Item0
+				{
+					position[]={8149.4175,296.12735,2026.9052};
+					azimut=143.965;
+					id=22;
+					side="WEST";
+					vehicle="US_Delta_Force_TL_EP1";
+					player="PLAY CDG";
+					leader=1;
+					rank="CAPTAIN";
+					skill=1;
+					text="Delta1_1";
+					init="this setIdentity ""Delta1_1""; Delta1 = group this; {_x assignAsCargo MH47E_Kilo6_4} forEach units group this;";
+					description="ODA Delta 1-1";
+					synchronizations[]={196,195};
+				};
+				class Item1
+				{
+					position[]={8148.8418,296.12735,2027.8311};
+					azimut=143.965;
+					id=23;
+					side="WEST";
+					vehicle="US_Delta_Force_Air_Controller_EP1";
+					player="PLAY CDG";
+					rank="LIEUTENANT";
+					skill=1;
+					text="Delta1_2";
+					init="this setIdentity ""Delta1_2"";";
+				};
+				class Item2
+				{
+					position[]={8148.269,296.12735,2028.83};
+					azimut=143.965;
+					id=24;
+					side="WEST";
+					vehicle="US_Delta_Force_Assault_EP1";
+					player="PLAY CDG";
+					rank="SERGEANT";
+					skill=1;
+					text="Delta1_3";
+					init="this setIdentity ""Delta1_3"";";
+				};
+				class Item3
+				{
+					position[]={8147.6841,296.12735,2029.8954};
+					azimut=143.965;
+					id=25;
+					side="WEST";
+					vehicle="US_Delta_Force_MG_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Delta1_4";
+					init="this setIdentity ""Delta1_4"";";
+				};
+				class Item4
+				{
+					position[]={8147.1016,296.12735,2030.9159};
+					azimut=143.965;
+					id=26;
+					side="WEST";
+					vehicle="US_Delta_Force_M14_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Delta1_5";
+					init="this setIdentity ""Delta1_5"";";
+				};
+				class Item5
+				{
+					position[]={8146.501,296.12735,2032.0273};
+					azimut=143.965;
+					id=27;
+					side="WEST";
+					vehicle="US_Delta_Force_Medic_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Delta1_6";
+					init="this setIdentity ""Delta1_6"";";
+				};
+			};
+			class Waypoints
+			{
+				items=14;
+				class Item0
+				{
+					position[]={8149.4238,296.12735,2026.8973};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					timeoutMin=20;
+					timeoutMid=20;
+					timeoutMax=20;
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8155.4712,296.04001,2016.0018};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={8087.7993,296.04001,1937.6208};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={8097.9507,296.04001,1943.4968};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={8103.2603,296.04001,1946.6967};
+					type="GETIN";
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					expActiv="Delta_loaded=true;publicVariable ""Delta_loaded"";";
+					synchronizations[]={0};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={10110.6,342.77191,2243.6108};
+					type="GETOUT";
+					formation="WEDGE";
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf""; (group this) setFormDir 300;";
+					synchronizations[]={9};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={9971.8799,342.92523,2324.2029};
+					combatMode="RED";
+					formation="STAG COLUMN";
+					speed="NORMAL";
+					combat="COMBAT";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={10135.773,345.58151,2321.6055};
+					type="SAD";
+					combatMode="RED";
+					combat="COMBAT";
+					synchronizations[]={21};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item8
+				{
+					position[]={10134.251,347.57312,2347.9524};
+					type="LEADER";
+					combat="AWARE";
+					expActiv="_null=[""<t color='#2cb88e' size='1'>Village Cleared!<br />Delta Squads Joined!<br />East To Exfil!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+					synchronizations[]={2,3,4,25};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item9
+				{
+					position[]={10712.065,382.1882,2346.7766};
+					placement=20;
+					combatMode="RED";
+					formation="STAG COLUMN";
+					speed="FULL";
+					combat="AWARE";
+					synchronizations[]={24};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item10
+				{
+					position[]={11015.572,405.30396,2468.0308};
+					speed="FULL";
+					combat="AWARE";
+					synchronizations[]={5};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item11
+				{
+					position[]={11027.373,407.53116,2512.4683};
+					type="GETIN";
+					synchronizations[]={28};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item12
+				{
+					position[]={8288.0938,296.04001,2052.1692};
+					type="GETOUT";
+					speed="LIMITED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item13
+				{
+					position[]={8145.0063,296.12735,2046.8383};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item22
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=3;
+				class Item0
+				{
+					position[]={8179.2773,296.04001,1991.2155};
+					azimut=60;
+					special="NONE";
+					id=91;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					leader=1;
+					lock="UNLOCKED";
+					rank="CAPTAIN";
+					skill=1;
+					text="Kilo6_3_1";
+					init="this setIdentity ""Kilo6_3_1""; Kilo6_3 = group this; (group this) addVehicle MH47E_Kilo6_3; {_x disableAI ""MOVE""} forEach units group this; _null=[MH47E_Kilo6_3,group this] execVM ""008\assignToVehiclePos.sqf"";";
+					description="MH-47E Kilo 6-3_1";
+					synchronizations[]={196,195};
+				};
+				class Item1
+				{
+					position[]={8179.9121,296.04001,1990.8708};
+					azimut=60;
+					special="NONE";
+					id=168;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="LIEUTENANT";
+					skill=1;
+					text="Kilo6_3_2";
+					init="this setIdentity ""Kilo6_3_2""; Kilo6_3 = group this;";
+					description="MH-47E Kilo 6-3_2";
+				};
+				class Item2
+				{
+					position[]={8180.5317,296.04001,1990.4946};
+					azimut=60;
+					special="NONE";
+					id=169;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="SERGEANT";
+					skill=1;
+					text="Kilo6_3_3";
+					init="this setIdentity ""Kilo6_3_3""; Kilo6_3 = group this;";
+					description="MH-47E Kilo 6-3_3";
+				};
+			};
+			class Waypoints
+			{
+				items=8;
+				class Item0
+				{
+					position[]={8169.043,296.04001,1985.0162};
+					type="LOAD";
+					combatMode="YELLOW";
+					speed="LIMITED";
+					combat="CARELESS";
+					synchronizations[]={13,14};
+					class Effects
+					{
+					};
+					timeoutMin=12;
+					timeoutMid=12;
+					timeoutMax=12;
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8583.7529,299.6824,2228.2097};
+					combatMode="YELLOW";
+					speed="LIMITED";
+					combat="CARELESS";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={10680.816,378.41418,2288.2068};
+					combat="CARELESS";
+					expActiv="{commandGetOut [_x]} forEach units (group this);";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={10725.347,381.58209,2290.0732};
+					type="TR UNLOAD";
+					speed="LIMITED";
+					expActiv="(driver vehicle this) setBehaviour ""CARELESS""; ";
+					synchronizations[]={8};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={8286.7393,296.04001,1887.9246};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={8168.6001,296.04001,1983.4236};
+					type="GETOUT";
+					speed="LIMITED";
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf"";";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={8188.355,296.04001,2020.3628};
+					speed="LIMITED";
+					combat="CARELESS";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={8188.6001,296.04001,2022.1924};
+					type="JOIN";
+					synchronizations[]={10};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item23
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=6;
+				class Item0
+				{
+					position[]={8160.4971,296.12735,2033.2706};
+					azimut=143.965;
+					id=85;
+					side="WEST";
+					vehicle="US_Delta_Force_TL_EP1";
+					player="PLAY CDG";
+					leader=1;
+					rank="LIEUTENANT";
+					skill=1;
+					text="Charlie1_1";
+					init="this setIdentity ""Charlie1_1""; Charlie1 = group this; {_x assignAsCargo MH47E_Kilo6_3} forEach units group this;";
+					description="ODA Charlie 1-1";
+					synchronizations[]={196,195};
+				};
+				class Item1
+				{
+					position[]={8159.9209,296.12735,2034.1965};
+					azimut=143.965;
+					id=86;
+					side="WEST";
+					vehicle="US_Delta_Force_Air_Controller_EP1";
+					player="PLAY CDG";
+					rank="SERGEANT";
+					skill=1;
+					text="Charlie1_2";
+					init="this setIdentity ""Charlie1_2""; ";
+				};
+				class Item2
+				{
+					position[]={8159.3481,296.12735,2035.1958};
+					azimut=143.965;
+					id=87;
+					side="WEST";
+					vehicle="US_Delta_Force_Assault_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Charlie1_3";
+					init="this setIdentity ""Charlie1_3"";";
+				};
+				class Item3
+				{
+					position[]={8158.7632,296.12735,2036.2612};
+					azimut=143.965;
+					id=88;
+					side="WEST";
+					vehicle="US_Delta_Force_AR_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Charlie1_4";
+					init="this setIdentity ""Charlie1_4"";";
+				};
+				class Item4
+				{
+					position[]={8158.1807,296.12735,2037.2819};
+					azimut=143.965;
+					id=89;
+					side="WEST";
+					vehicle="US_Delta_Force_Marksman_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Charlie1_5";
+					init="this setIdentity ""Charlie1_5"";";
+				};
+				class Item5
+				{
+					position[]={8157.5801,296.12735,2038.3932};
+					azimut=143.965;
+					id=90;
+					side="WEST";
+					vehicle="US_Delta_Force_Medic_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Charlie1_6";
+					init="this setIdentity ""Charlie1_6"";";
+				};
+			};
+			class Waypoints
+			{
+				items=9;
+				class Item0
+				{
+					position[]={8160.5029,296.12735,2033.2628};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					timeoutMin=20;
+					timeoutMid=20;
+					timeoutMax=20;
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8166.5527,296.04001,2022.3671};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={8152.2222,296.04001,1975.2665};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={8162.3735,296.04001,1981.1425};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={8167.7441,296.04001,1984.2173};
+					type="GETIN";
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					expActiv="Charlie_loaded=true;publicVariable ""Charlie_loaded"";";
+					synchronizations[]={13};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={10695.381,380.65466,2297.2114};
+					type="GETOUT";
+					formation="WEDGE";
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf""; (group this) setFormDir 100;";
+					synchronizations[]={8};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={10364.504,356.90625,2357.3464};
+					combatMode="RED";
+					formation="STAG COLUMN";
+					speed="NORMAL";
+					combat="COMBAT";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={10148.449,347.54907,2348.1399};
+					type="SAD";
+					combatMode="RED";
+					combat="COMBAT";
+					synchronizations[]={20};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item8
+				{
+					position[]={10146.559,347.6156,2348.0952};
+					type="JOIN";
+					combat="AWARE";
+					synchronizations[]={4};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item24
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=6;
+				class Item0
+				{
+					position[]={8191.4395,296.13214,2050.6401};
+					azimut=143.965;
+					id=92;
+					side="WEST";
+					vehicle="US_Delta_Force_TL_EP1";
+					player="PLAYER COMMANDER";
+					leader=1;
+					rank="LIEUTENANT";
+					skill=1;
+					text="Bravo1_1";
+					init="this setIdentity ""Bravo1_1""; Bravo1 = group this; {_x assignAsCargo MH47E_Kilo6_2} forEach units group this; ";
+					description="ODA Bravo 1-1";
+					synchronizations[]={31,196,195};
+				};
+				class Item1
+				{
+					position[]={8190.8643,296.13214,2051.5659};
+					azimut=143.965;
+					id=93;
+					side="WEST";
+					vehicle="US_Delta_Force_Air_Controller_EP1";
+					player="PLAY CDG";
+					rank="SERGEANT";
+					skill=1;
+					text="Bravo1_2";
+					init="this setIdentity ""Bravo1_2""; _null=[player,this] spawn BIS_fnc_spotter;";
+				};
+				class Item2
+				{
+					position[]={8190.291,296.13214,2052.5645};
+					azimut=143.965;
+					id=94;
+					side="WEST";
+					vehicle="US_Delta_Force_Assault_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Bravo1_3";
+					init="this setIdentity ""Bravo1_3"";";
+				};
+				class Item3
+				{
+					position[]={8189.707,296.13214,2053.6299};
+					azimut=143.965;
+					id=95;
+					side="WEST";
+					vehicle="US_Delta_Force_MG_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Bravo1_4";
+					init="this setIdentity ""Bravo1_4"";";
+				};
+				class Item4
+				{
+					position[]={8189.124,296.13214,2054.6504};
+					azimut=143.965;
+					id=96;
+					side="WEST";
+					vehicle="US_Delta_Force_M14_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Bravo1_5";
+					init="this setIdentity ""Bravo1_5"";";
+				};
+				class Item5
+				{
+					position[]={8188.5234,296.13214,2055.7622};
+					azimut=143.965;
+					id=97;
+					side="WEST";
+					vehicle="US_Delta_Force_Medic_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Bravo1_6";
+					init="this setIdentity ""Bravo1_6"";";
+				};
+			};
+			class Waypoints
+			{
+				items=9;
+				class Item0
+				{
+					position[]={8191.4463,296.13214,2050.6323};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					timeoutMin=20;
+					timeoutMid=20;
+					timeoutMax=20;
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8197.8506,296.04001,2040.0719};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="ALWAYS";
+				};
+				class Item2
+				{
+					position[]={8214.4795,296.04001,2011.048};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={8222.541,296.04001,2016.0625};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={8227.9473,296.04001,2019.1151};
+					type="GETIN";
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					expActiv="Bravo_loaded=true;publicVariable ""Bravo_loaded"";";
+					synchronizations[]={19};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={10038.591,347.85565,2380.1633};
+					type="GETOUT";
+					formation="WEDGE";
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf""; (group this) setFormDir 180;";
+					synchronizations[]={17};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={10038.697,344.90186,2329.1956};
+					combatMode="RED";
+					formation="STAG COLUMN";
+					speed="NORMAL";
+					combat="COMBAT";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={10123.472,345.88553,2328.7493};
+					type="SAD";
+					combatMode="RED";
+					combat="COMBAT";
+					synchronizations[]={23};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item8
+				{
+					position[]={10123.675,347.35181,2347.9497};
+					type="JOIN";
+					combat="AWARE";
+					synchronizations[]={2};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item25
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=3;
+				class Item0
+				{
+					position[]={8300.7344,296.04001,2060.8931};
+					azimut=60;
+					special="NONE";
+					id=106;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					leader=1;
+					lock="UNLOCKED";
+					rank="CAPTAIN";
+					skill=1;
+					text="Kilo6_1_1";
+					init="this setIdentity ""Kilo6_1_1""; Kilo6_1 = group this; (group this) addVehicle MH47E_Kilo6_1; {_x disableAI ""MOVE""} forEach units group this; _null=[MH47E_Kilo6_1,group this] execVM ""008\assignToVehiclePos.sqf"";";
+					description="MH-47E Kilo 6-1_1";
+					synchronizations[]={196,195};
+				};
+				class Item1
+				{
+					position[]={8301.7178,296.04001,2060.5051};
+					azimut=60;
+					special="NONE";
+					id=164;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="LIEUTENANT";
+					skill=1;
+					text="Kilo6_1_2";
+					init="this setIdentity ""Kilo6_1_2""; Kilo6_1 = group this;";
+					description="MH-47E Kilo 6-1_2";
+				};
+				class Item2
+				{
+					position[]={8302.6543,296.04001,2060.1077};
+					azimut=60;
+					special="NONE";
+					id=165;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="SERGEANT";
+					skill=1;
+					text="Kilo6_1_3";
+					init="this setIdentity ""Kilo6_1_3""; Kilo6_1 = group this;";
+					description="MH-47E Kilo 6-1_3";
+				};
+			};
+			class Waypoints
+			{
+				items=15;
+				class Item0
+				{
+					position[]={8288.0605,296.04001,2053.6567};
+					type="LOAD";
+					combatMode="YELLOW";
+					speed="LIMITED";
+					combat="CARELESS";
+					synchronizations[]={1,11};
+					class Effects
+					{
+					};
+					timeoutMin=4;
+					timeoutMid=4;
+					timeoutMax=4;
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8976.8896,325.30725,2456.501};
+					combatMode="YELLOW";
+					speed="LIMITED";
+					combat="CARELESS";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={10466.469,426.11243,2656.5576};
+					combat="CARELESS";
+					expActiv="{commandGetOut [_x]} forEach units (group this);";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={10532.296,441.06851,2673.1289};
+					type="TR UNLOAD";
+					expActiv="(driver vehicle this) setBehaviour ""CARELESS""; ";
+					synchronizations[]={7};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={8418.9951,296.04001,1963.812};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={8288.6221,296.04001,2052.5061};
+					type="GETOUT";
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf"";";
+					synchronizations[]={6};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={8289.1826,296.04001,2052.8721};
+					type="GETIN";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={10603.619,386.10718,2497.8828};
+					speed="FULL";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item8
+				{
+					position[]={11031.05,408.46326,2524.8276};
+					type="LOAD";
+					speed="NORMAL";
+					combat="AWARE";
+					synchronizations[]={28};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item9
+				{
+					position[]={10992.713,409.03235,2377.8555};
+					speed="LIMITED";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item10
+				{
+					position[]={8640.3633,310.8049,2008.6282};
+					speed="FULL";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item11
+				{
+					position[]={8421.7617,296.04001,1960.0393};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item12
+				{
+					position[]={8287.5518,296.04001,2051.7961};
+					type="TR UNLOAD";
+					speed="LIMITED";
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf"";";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item13
+				{
+					position[]={8268.043,296.04001,2040.7947};
+					type="GETOUT";
+					combatMode="RED";
+					speed="LIMITED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item14
+				{
+					position[]={8250.8369,296.04001,2050.8806};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item26
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=6;
+				class Item0
+				{
+					position[]={8202.5195,296.13214,2057.0054};
+					azimut=143.965;
+					id=100;
+					side="WEST";
+					vehicle="US_Delta_Force_TL_EP1";
+					player="PLAY CDG";
+					leader=1;
+					rank="LIEUTENANT";
+					skill=1;
+					text="Alpha1_1";
+					init="this setIdentity ""Alpha1_1""; Alpha1 = group this; {_x assignAsCargo MH47E_Kilo6_1} forEach units group this;";
+					description="ODA Alpha 1-1";
+					synchronizations[]={196,195};
+				};
+				class Item1
+				{
+					position[]={8201.9434,296.13214,2057.9312};
+					azimut=143.965;
+					id=101;
+					side="WEST";
+					vehicle="US_Delta_Force_Air_Controller_EP1";
+					player="PLAY CDG";
+					rank="SERGEANT";
+					skill=1;
+					text="Alpha1_2";
+					init="this setIdentity ""Alpha1_2"";";
+				};
+				class Item2
+				{
+					position[]={8201.3711,296.13214,2058.9307};
+					azimut=143.965;
+					id=102;
+					side="WEST";
+					vehicle="US_Delta_Force_Assault_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Alpha1_3";
+					init="this setIdentity ""Alpha1_3"";";
+				};
+				class Item3
+				{
+					position[]={8200.7861,296.13214,2059.9961};
+					azimut=143.965;
+					id=103;
+					side="WEST";
+					vehicle="US_Delta_Force_AR_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Alpha1_4";
+					init="this setIdentity ""Alpha1_4""; ";
+				};
+				class Item4
+				{
+					position[]={8200.2031,296.13214,2061.0166};
+					azimut=143.965;
+					id=104;
+					side="WEST";
+					vehicle="US_Delta_Force_Marksman_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Alpha1_5";
+					init="this setIdentity ""Alpha1_5""; ";
+				};
+				class Item5
+				{
+					position[]={8199.6025,296.13214,2062.1279};
+					azimut=143.965;
+					id=105;
+					side="WEST";
+					vehicle="US_Delta_Force_Medic_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Alpha1_6";
+					init="this setIdentity ""Alpha1_6"";";
+				};
+			};
+			class Waypoints
+			{
+				items=9;
+				class Item0
+				{
+					position[]={8202.5254,296.13214,2056.9976};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					timeoutMin=20;
+					timeoutMid=20;
+					timeoutMax=20;
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8208.8535,296.04001,2046.1586};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={8271.1533,296.04001,2043.98};
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={8281.3057,296.04001,2049.8557};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={8286.7617,296.04001,2052.8579};
+					type="GETIN";
+					combatMode="RED";
+					formation="FILE";
+					speed="FULL";
+					expActiv="Alpha_loaded=true;publicVariable ""Alpha_loaded"";";
+					synchronizations[]={1};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={10509.329,436.19363,2665.4924};
+					type="GETOUT";
+					formation="WEDGE";
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf""; (group this) setFormDir 240; ";
+					synchronizations[]={7};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={10492.332,419.98019,2623.6907};
+					combatMode="RED";
+					formation="STAG COLUMN";
+					speed="NORMAL";
+					combat="COMBAT";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={10134.092,347.67023,2358.9094};
+					type="SAD";
+					combatMode="RED";
+					combat="COMBAT";
+					synchronizations[]={22};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item8
+				{
+					position[]={10134.133,347.71011,2356.4814};
+					type="JOIN";
+					combat="AWARE";
+					synchronizations[]={3};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item27
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8133.2251,294.14505,2147.6252};
+					azimut=-25.375563;
+					id=31;
+					side="LOGIC";
+					vehicle="AmbientCombatManager";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+					text="acm";
+					init="[this, [""TK_INS_Group"", ""TK_INS_Patrol"", ""TK_INS_AATeam"", ""TK_INS_ATTeam"", ""TK_INS_Technicals"", ""TK_INS_MotorizedGroup""]] call BIS_ACM_addGroupClassesFunc;";
+					synchronizations[]={92};
+				};
+			};
+		};
+		class Item28
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8078.729,296.45264,2225.0923};
+					id=116;
+					side="LOGIC";
+					vehicle="MartaManager";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+					init="setGroupIconsVisible [false, false];";
+				};
+			};
+		};
+		class Item29
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8281.8359,297.11694,2225.47};
+					id=117;
+					side="LOGIC";
+					vehicle="SecOpManager";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+					text="secop";
+					init="this setVariable [""settings"", [[], true, nil, nil, false]];                   this setVariable [""settings"", [[], true, [""Bravo"", [""Bravo""], ""PAPABEAR"", [""PAPABEAR""]], 120, false]]; this setVariable [""TSS_vehicle_custom"", MH47E_Kilo6_5];                                                    ";
+				};
+			};
+		};
+		class Item30
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={7967.1836,296.04001,1971.5522};
+					azimut=90;
+					id=119;
+					side="WEST";
+					vehicle="US_Delta_Force_EP1";
+					leader=1;
+					rank="CORPORAL";
+					skill=1;
+					text="Pyro2";
+					init="this setIdentity ""Pyro2""; FO2 = group this; _null=[this] execVM ""markerID.sqf""; this removeWeapon ""NVGoggles""; this moveInGunner aa1; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; _null = [this,180,""COMBAT"",""UP"",true, 10] execVM ""GuardPost.sqf"";";
+				};
+			};
+		};
+		class Item31
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=2;
+				class Item0
+				{
+					position[]={8268.4111,296.04001,2078.9802};
+					azimut=150;
+					id=128;
+					side="WEST";
+					vehicle="US_Delta_Force_Medic_EP1";
+					player="PLAY CDG";
+					leader=1;
+					lock="UNLOCKED";
+					rank="SERGEANT";
+					skill=1;
+					text="Adams";
+					init="this setIdentity ""Adams""; {[_x] execVM ""markerID.sqf""} forEach units group this;this moveincargo ambulance2";
+					synchronizations[]={196,195};
+				};
+				class Item1
+				{
+					position[]={8264.8633,296.04001,2076.9951};
+					azimut=150;
+					special="CARGO";
+					id=131;
+					side="WEST";
+					vehicle="US_Delta_Force_Medic_EP1";
+					player="PLAY CDG";
+					rank="CORPORAL";
+					skill=1;
+					text="Boston";
+					init="this setIdentity ""Boston"";this moveindriver ambulance2";
+				};
+			};
+			class Waypoints
+			{
+				items=2;
+				class Item0
+				{
+					position[]={8266.5439,296.04001,2077.9509};
+					type="SUPPORT";
+					formation="ECH RIGHT";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8266.791,296.04001,2077.4177};
+					type="SENTRY";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item32
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=2;
+				class Item0
+				{
+					position[]={8250.6768,296.04001,2068.7026};
+					azimut=150;
+					special="CARGO";
+					id=130;
+					side="WEST";
+					vehicle="US_Delta_Force_Medic_EP1";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="CORPORAL";
+					skill=1;
+					text="Chicago";
+					init="this setIdentity ""Chicago""; this moveindriver ambulance1";
+					synchronizations[]={196,195};
+				};
+				class Item1
+				{
+					position[]={8255.1133,296.04001,2071.0808};
+					azimut=150;
+					special="CARGO";
+					id=132;
+					side="WEST";
+					vehicle="US_Delta_Force_Medic_EP1";
+					player="PLAY CDG";
+					leader=1;
+					rank="SERGEANT";
+					skill=1;
+					text="Denver";
+					init="this setIdentity ""Denver""; {[_x] execVM ""markerID.sqf""} forEach units group this; this moveincargo ambulance1;";
+				};
+			};
+			class Waypoints
+			{
+				items=2;
+				class Item0
+				{
+					position[]={8252.8555,296.04001,2069.8674};
+					type="SUPPORT";
+					formation="ECH LEFT";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8253.1338,296.04001,2069.3955};
+					type="SENTRY";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item33
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=5;
+				class Item0
+				{
+					position[]={5795.6982,83.040001,11383.629};
+					azimut=315;
+					id=133;
+					side="WEST";
+					vehicle="USMC_Soldier_Pilot";
+					player="PLAY CDG";
+					leader=1;
+					lock="UNLOCKED";
+					rank="CAPTAIN";
+					skill=1;
+					text="Venom1_1";
+					init="this setIdentity ""Venom1_1""; Venom = group this; (group this) addVehicle Venom1; {_x disableAI ""MOVE""} forEach units group this; _null=[Venom1,group this] execVM ""008\assignToVehiclePos.sqf"";";
+					description="ODA Captain Krenshaw Venom-1_1";
+					synchronizations[]={140,141,196,195};
+				};
+				class Item1
+				{
+					position[]={5798.8081,83.040001,11383.09};
+					azimut=315;
+					id=175;
+					side="WEST";
+					vehicle="USMC_Soldier_Pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="LIEUTENANT";
+					skill=1;
+					text="Venom1_2";
+					init="this setIdentity ""Venom1_2""; Venom = group this; this moveInTurret [Venom1,[1]];";
+					description="Lieutenant Brady Venom-1_2";
+				};
+				class Item2
+				{
+					position[]={5801.8271,83.040001,11382.483};
+					azimut=315;
+					special="NONE";
+					id=176;
+					side="WEST";
+					vehicle="FR_Miles";
+					player="PLAY CDG";
+					rank="LIEUTENANT";
+					skill=1;
+					text="Miles";
+					init="this setIdentity ""Miles""; Venom = group this; this moveInTurret [Venom1,[2]];";
+					description="Lieutenant Miles";
+				};
+				class Item3
+				{
+					position[]={5804.8965,83.040001,11381.89};
+					azimut=315;
+					id=177;
+					side="WEST";
+					vehicle="USMC_Soldier_Pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="SERGEANT";
+					skill=1;
+					text="Venom1_3";
+					init="this setIdentity ""Venom1_3""; Venom = group this; this moveInTurret [Venom1,[3]];";
+					description="Sergeant Stewart Venom-1_3";
+				};
+				class Item4
+				{
+					position[]={5807.9326,83.040001,11381.134};
+					azimut=315;
+					id=178;
+					side="WEST";
+					vehicle="USMC_Soldier_Pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="SERGEANT";
+					skill=1;
+					text="Venom1_4";
+					init="this setIdentity ""Venom1_4""; Venom = group this; this moveInTurret [Venom1,[4]];";
+					description="Sergeant Westfall Venom-1_4";
+				};
+			};
+			class Waypoints
+			{
+				items=11;
+				class Item0
+				{
+					position[]={6937.8232,34.687828,12509.203};
+					combatMode="RED";
+					formation="WEDGE";
+					speed="NORMAL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={9036.3662,94.210365,12506.059};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={12371.953,177.53886,10058.003};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={12428.393,425.26956,2804.5508};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={8185.6875,296.04001,1754.9883};
+					type="GETOUT";
+					combatMode="GREEN";
+					formation="WEDGE";
+					speed="NORMAL";
+					combat="CARELESS";
+					expActiv="{_x action [""getOut"", Venom1]} forEach units (group this);{unassignVehicle Venom1} forEach units (group this); (group this) leaveVehicle Venom1; {commandGetOut [_x]} forEach units (group this); ";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={8191.8633,296.04001,1733.3031};
+					combatMode="RED";
+					combat="AWARE";
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf"";";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={8180.3652,296.04001,2037.1704};
+					expActiv="_null=[sov2,group this] execVM ""008\assignToVehiclePos.sqf"";";
+					class Effects
+					{
+					};
+					showWP="ALWAYS";
+				};
+				class Item7
+				{
+					position[]={8200.8672,297.16129,2236.6406};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item8
+				{
+					position[]={9893.4414,340.53796,2331.4675};
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					timeoutMin=10;
+					timeoutMid=20;
+					timeoutMax=30;
+					showWP="NEVER";
+				};
+				class Item9
+				{
+					position[]={10922.313,402.12106,2470.3262};
+					type="GETOUT";
+					formation="STAG COLUMN";
+					speed="NORMAL";
+					expActiv="{_x action [""getOut"", sov2]} forEach units (group this); {unassignVehicle sov2} forEach units (group this); (group this) leaveVehicle sov2; {commandGetOut [_x]} forEach units (group this);";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item10
+				{
+					position[]={11013.7,405.13504,2461.3296};
+					type="JOIN";
+					synchronizations[]={29};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item34
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=5;
+				class Item0
+				{
+					position[]={5800.8853,83.040001,11371.082};
+					azimut=317.81601;
+					id=135;
+					side="WEST";
+					vehicle="FR_Commander";
+					player="PLAY CDG";
+					leader=1;
+					rank="COLONEL";
+					skill=1;
+					text="Command1";
+					init="this setIdentity ""Command1""; Command = group this; {_x moveincargo venom1} forEach units this;";
+					description="ODA Colonel Powell Command-1-Razor";
+					synchronizations[]={141,140,196,195};
+				};
+				class Item1
+				{
+					position[]={5800.8091,83.040001,11367.896};
+					azimut=317.81601;
+					id=136;
+					side="WEST";
+					vehicle="FR_Cooper";
+					player="PLAY CDG";
+					rank="SERGEANT";
+					skill=1;
+					text="Cooper";
+					init="this setIdentity ""Cooper""; Command = group this;";
+					description="Sergeant Cooper Command-2-Razor";
+				};
+				class Item2
+				{
+					position[]={5800.8433,83.040001,11364.811};
+					azimut=317.81601;
+					id=137;
+					side="WEST";
+					vehicle="FR_Sykes";
+					player="PLAY CDG";
+					rank="SERGEANT";
+					skill=1;
+					text="Sykes";
+					init="this setIdentity ""Sykes""; Command = group this;";
+					description="Sergeant Sykes Command-3-Razor";
+				};
+				class Item3
+				{
+					position[]={5800.7407,83.040001,11361.504};
+					azimut=317.81601;
+					id=138;
+					side="WEST";
+					vehicle="FR_Rodriguez";
+					player="PLAY CDG";
+					rank="SERGEANT";
+					skill=1;
+					text="Rodriguez";
+					init="this setIdentity ""Rodriguez""; Command = group this;";
+					description="Sergeant Rodriguez Command-4-Razor";
+				};
+				class Item4
+				{
+					position[]={5800.5669,83.040001,11358.345};
+					azimut=317.81601;
+					id=139;
+					side="WEST";
+					vehicle="FR_OHara";
+					player="PLAY CDG";
+					rank="SERGEANT";
+					skill=1;
+					text="Ohara";
+					init="this setIdentity ""Ohara""; Command = group this;";
+					description="Sergeant Ohara Command-5-Razor";
+				};
+			};
+			class Waypoints
+			{
+				items=10;
+				class Item0
+				{
+					position[]={8182.145,296.04001,1757.682};
+					type="GETOUT";
+					combatMode="RED";
+					formation="WEDGE";
+					speed="NORMAL";
+					combat="AWARE";
+					expActiv="{_x action [""getOut"", Venom1]} forEach units (group this);{unassignVehicle Venom1} forEach units (group this); (group this) leaveVehicle Venom1; {commandGetOut [_x]} forEach units (group this); ";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8189.0273,296.04001,1731.7855};
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf"";";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={8177.5894,296.04001,2035.5713};
+					expActiv="_null=[sov1,group this] execVM ""008\assignToVehiclePos.sqf"";";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={8198.6914,297.23428,2241.3564};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={9888.0713,340.5181,2337.5481};
+					combatMode="RED";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					timeoutMin=10;
+					timeoutMid=20;
+					timeoutMax=30;
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={10914.391,402.16513,2474.9597};
+					type="GETOUT";
+					formation="STAG COLUMN";
+					speed="NORMAL";
+					expActiv="{_x action [""getOut"", sov1]} forEach units (group this);{unassignVehicle sov1} forEach units (group this); (group this) leaveVehicle sov1; {commandGetOut [_x]} forEach units (group this);";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={11014.87,405.23611,2465.512};
+					type="JOIN";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={11016.077,405.34619,2462.8325};
+					type="LEADER";
+					synchronizations[]={29};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item8
+				{
+					position[]={11028.19,407.48154,2508.9043};
+					type="GETIN";
+					synchronizations[]={30};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item9
+				{
+					position[]={8265.1113,296.04001,2064.9275};
+					combatMode="RED";
+					formation="STAG COLUMN";
+					speed="NORMAL";
+					combat="AWARE";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item35
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={5784.7173,83.040001,11386.414};
+					azimut=-44.929798;
+					id=141;
+					side="LOGIC";
+					vehicle="AlternativeInjurySimulation";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+					synchronizations[]={133,135,228};
+				};
+			};
+		};
+		class Item36
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={5793.4175,83.040001,11395.196};
+					azimut=-44.929798;
+					id=140;
+					side="LOGIC";
+					vehicle="FirstAidSystem";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+					synchronizations[]={140,133,135,228};
+				};
+			};
+		};
+		class Item37
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8180.3105,296.133,2225.4871};
+					special="NONE";
+					id=142;
+					side="LOGIC";
+					vehicle="Logic";
+					leader=1;
+					lock="UNLOCKED";
+					skill=1;
+					text="Server";
+					init="LaunchOperation=false;publicVariable ""LaunchOperation""; Alpha_loaded=false;publicVariable ""Alpha_loaded""; Bravo_loaded=false;publicVariable ""Bravo_loaded"";  Charlie_loaded=false;publicVariable ""Charlie_loaded"";  Delta_loaded=false;publicVariable ""Delta_loaded"";       ";
+				};
+			};
+		};
+		class Item38
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=3;
+				class Item0
+				{
+					position[]={8061.8706,296.04001,1970.4027};
+					azimut=66.930397;
+					special="NONE";
+					id=143;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					leader=1;
+					lock="UNLOCKED";
+					rank="CAPTAIN";
+					skill=1;
+					text="Kilo6_5_1";
+					init="this setIdentity ""Kilo6_5_1""; Kilo6_5 = group this; (group this) addVehicle MH47E_Kilo6_5; {_x disableAI ""MOVE""} forEach units group this; _null=[MH47E_Kilo6_5,group this] execVM ""008\assignToVehiclePos.sqf"";";
+					description="MH-47E Kilo 6-5_1";
+					synchronizations[]={196,195};
+				};
+				class Item1
+				{
+					position[]={8063.6846,296.04001,1968.9661};
+					azimut=66.930397;
+					special="NONE";
+					id=172;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					lock="UNLOCKED";
+					rank="LIEUTENANT";
+					skill=1;
+					text="Kilo6_5_2";
+					init="this setIdentity ""Kilo6_5_2""; Kilo6_5 = group this;";
+					description="MH-47E Kilo 6-5_2";
+				};
+				class Item2
+				{
+					position[]={8065.6392,296.04001,1967.6421};
+					azimut=66.930397;
+					special="NONE";
+					id=173;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					lock="UNLOCKED";
+					rank="SERGEANT";
+					skill=1;
+					text="Kilo6_5_3";
+					init="this setIdentity ""Kilo6_5_3""; Kilo6_5 = group this;";
+					description="MH-47E Kilo 6-5_3";
+				};
+			};
+			class Waypoints
+			{
+				items=8;
+				class Item0
+				{
+					position[]={8055.7734,296.17728,1967.0342};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8059.7168,296.3718,1960.3975};
+					expActiv="MH47E_Kilo6_5 land ""land""; if (isEngineOn MH47E_Kilo6_5) then { MH47E_Kilo6_5 engineOn false; (driver MH47E_Kilo6_5) action [""engineOff"", MH47E_Kilo6_5];}; ";
+					synchronizations[]={26};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={9190.3018,363.06271,2625.4219};
+					combatMode="WHITE";
+					speed="NORMAL";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={10639.585,456.30707,2856.3889};
+					speed="FULL";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={11032.525,408.53293,2524.959};
+					type="LOAD";
+					synchronizations[]={30};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={8331.9795,304.04593,1735.9648};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={8054.4502,296.04001,1968.9896};
+					type="TR UNLOAD";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={8054.1167,296.04001,1969.5854};
+					expActiv="MH47E_Kilo6_5 land ""land""; if (isEngineOn MH47E_Kilo6_5) then { MH47E_Kilo6_5 engineOn false; (driver MH47E_Kilo6_5) action [""engineOff"", MH47E_Kilo6_5];};";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item39
+		{
+			side="GUER";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8680.7207,401.22375,1414.7834};
+					azimut=150;
+					id=146;
+					side="GUER";
+					vehicle="TK_GUE_Soldier_Sniper_EP1";
+					leader=1;
+					rank="CORPORAL";
+					skill=1;
+					text="sniper_green";
+					markers[]=
+					{
+						"sniper_green_3",
+						"sniper_green_2",
+						"sniper_green",
+						"sniper_green_1"
+					};
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8680.7207,401.22375,1414.7834};
+					id=146;
+					type="GUARD";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item40
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={7953.9238,296.32083,1928.1274};
+					azimut=90;
+					id=147;
+					side="WEST";
+					vehicle="US_Delta_Force_EP1";
+					leader=1;
+					rank="CORPORAL";
+					skill=1;
+					text="Pyro6";
+					init="this setIdentity ""Pyro6""; FO2 = group this; _null=[this] execVM ""markerID.sqf""; this removeWeapon ""NVGoggles""; this moveInGunner aa2; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; _null = [this,180,""COMBAT"",""UP"",true, 10] execVM ""GuardPost.sqf"";";
+				};
+			};
+		};
+		class Item41
+		{
+			side="EAST";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={7450.584,302.69852,2267.8672};
+					azimut=150;
+					id=148;
+					side="EAST";
+					vehicle="MVD_Soldier_Sniper";
+					leader=1;
+					rank="CORPORAL";
+					skill=1;
+					text="sniper_red";
+					markers[]=
+					{
+						"sniper_red_3",
+						"sniper_red",
+						"sniper_red_2",
+						"sniper_red_1"
+					};
+				};
+			};
+			class Waypoints
+			{
+				items=1;
+				class Item0
+				{
+					position[]={7450.584,302.69852,2267.8672};
+					id=148;
+					type="GUARD";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item42
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={7955.0747,301.34875,1972.2675};
+					azimut=70;
+					id=149;
+					side="WEST";
+					vehicle="US_Soldier_AR_EP1";
+					leader=1;
+					rank="SERGEANT";
+					skill=1;
+					text="p1";
+					init="this setIdentity ""Pyro1""; FO2 = group this; _null=[this] execVM ""markerID.sqf""; _null=[this] execVM ""Cly_AddWeapon\cly_addweapon_m249_scoped_smaw.sqf""; this removeWeapon ""NVGoggles"";";
+					synchronizations[]={196,195};
+				};
+			};
+		};
+		class Item43
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=3;
+				class Item0
+				{
+					position[]={7961.167,296.14661,1950.1001};
+					azimut=90;
+					special="NONE";
+					id=150;
+					side="WEST";
+					vehicle="US_Delta_Force_EP1";
+					leader=1;
+					skill=1;
+					text="Pyro4";
+					init="Battery2 = group this; this setIdentity ""Pyro4""; _null=[this] execVM ""markerID.sqf""; this removeWeapon ""NVGoggles""; this moveInGunner m2; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""];";
+				};
+				class Item1
+				{
+					position[]={7964.5396,296.04001,1961.1478};
+					azimut=90;
+					special="NONE";
+					id=151;
+					side="WEST";
+					vehicle="US_Delta_Force_EP1";
+					skill=1;
+					text="Pyro3";
+					init="this setIdentity ""Pyro3""; _null=[this] execVM ""markerID.sqf""; this removeWeapon ""NVGoggles""; this moveInGunner m1; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""];";
+				};
+				class Item2
+				{
+					position[]={7957.7466,296.29086,1938.7355};
+					azimut=90;
+					special="NONE";
+					id=152;
+					side="WEST";
+					vehicle="US_Delta_Force_EP1";
+					skill=1;
+					text="Pyro5";
+					init="this setIdentity ""Pyro5""; _null=[this] execVM ""markerID.sqf""; this removeWeapon ""NVGoggles""; this moveInGunner m3; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""];";
+				};
+			};
+		};
+		class Item44
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=3;
+				class Item0
+				{
+					position[]={8241.5684,296.04001,2026.1071};
+					azimut=60;
+					special="NONE";
+					id=166;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="LIEUTENANT";
+					skill=1;
+					text="Kilo6_2_2";
+					init="this setIdentity ""Kilo6_2_2""; Kilo6_2 = group this;";
+					description="MH-47E Kilo 6-2_2";
+				};
+				class Item1
+				{
+					position[]={8242.5049,296.04001,2025.7096};
+					azimut=60;
+					special="NONE";
+					id=167;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="SERGEANT";
+					skill=1;
+					text="Kilo6_2_3";
+					init="this setIdentity ""Kilo6_2_3""; Kilo6_2 = group this;";
+					description="MH-47E Kilo 6-2_3";
+				};
+				class Item2
+				{
+					position[]={8240.6475,296.04001,2026.4725};
+					azimut=60;
+					special="NONE";
+					id=99;
+					side="WEST";
+					vehicle="dk_160thsoar_pilot";
+					player="PLAY CDG";
+					leader=1;
+					lock="UNLOCKED";
+					rank="CAPTAIN";
+					skill=1;
+					text="Kilo6_2_1";
+					init="this setIdentity ""Kilo6_2_1""; Kilo6_2 = group this; (group this) addVehicle MH47E_Kilo6_2; {_x disableAI ""MOVE""} forEach units group this; _null=[MH47E_Kilo6_2,group this] execVM ""008\assignToVehiclePos.sqf"";";
+					description="MH-47E Kilo 6-2_1";
+					synchronizations[]={196,195};
+				};
+			};
+			class Waypoints
+			{
+				items=8;
+				class Item0
+				{
+					position[]={8229.3184,296.04001,2019.8143};
+					type="LOAD";
+					combatMode="YELLOW";
+					formation="WEDGE";
+					speed="LIMITED";
+					combat="CARELESS";
+					synchronizations[]={16,19};
+					class Effects
+					{
+					};
+					timeoutMin=8;
+					timeoutMid=8;
+					timeoutMax=8;
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={8762.4629,306.97165,2331.8398};
+					combatMode="YELLOW";
+					speed="LIMITED";
+					combat="CARELESS";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={9951.1836,360.44229,2424.6614};
+					combat="CARELESS";
+					expActiv="{commandGetOut [_x]} forEach units (group this); 10 fadeMusic 0;";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={10039.269,348.61182,2390.4595};
+					type="TR UNLOAD";
+					expActiv="(driver vehicle this) setBehaviour ""CARELESS""; 10 fadeMusic .5;";
+					synchronizations[]={17};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item4
+				{
+					position[]={8353.7637,296.04001,1926.6571};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item5
+				{
+					position[]={8230.1309,296.04001,2017.1218};
+					type="GETOUT";
+					expActiv="_null=[getPos (leader (group this)),18,leader (group this)] execVM ""allRoundDefense.sqf"";";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item6
+				{
+					position[]={8190.7256,296.04001,2021.0173};
+					speed="LIMITED";
+					combat="CARELESS";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item7
+				{
+					position[]={8189.3018,296.04001,2022.2329};
+					type="JOIN";
+					synchronizations[]={18};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+		class Item45
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={7946.6797,302.21338,1957.6346};
+					azimut=288;
+					id=179;
+					side="LOGIC";
+					vehicle="Logic";
+					leader=1;
+					skill=1;
+					text="Land_Ind_Shed_Logic";
+					init="Land_Ind_Shed = ""Land_Ind_Shed_02_EP1"" createVehicle position this; Land_Ind_Shed setDir 18; Land_Ind_Shed setPosATL (Land_Ind_Shed modelToWorld [0,0,-1.4]); Land_Lamp = ""Land_Lamp_Small_EP1"" createVehicle position this; Land_Lamp setDir 288; Land_Lamp setPosATL (Land_Ind_Shed modelToWorld [3.4,-12.15,-4]);";
+				};
+			};
+		};
+		class Item46
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={7939.1138,296.73254,1934.5717};
+					azimut=288;
+					id=180;
+					side="LOGIC";
+					vehicle="Logic";
+					leader=1;
+					skill=1;
+					text="Land_Ind_Shed_Logic_2";
+					init="Land_Ind_Shed_2 = ""Land_Ind_Shed_02_EP1"" createVehicle position this; Land_Ind_Shed_2 setDir 18;";
+				};
+			};
+		};
+		class Item47
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8166.7842,294.06476,2164.7891};
+					azimut=-26.113464;
+					id=194;
+					side="LOGIC";
+					vehicle="BIS_SRRS_Logic";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+				};
+			};
+		};
+		class Item48
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8110.3677,294.02765,2136.259};
+					azimut=-25.150711;
+					id=195;
+					side="LOGIC";
+					vehicle="BattleFieldClearance";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+					text="fa2";
+					synchronizations[]={133,135,106,128,130,100,92,85,22,99,91,29,143,149,195,0};
+				};
+			};
+		};
+		class Item49
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8121.9512,294.07596,2141.9597};
+					azimut=-25.150711;
+					id=196;
+					side="LOGIC";
+					vehicle="AlternativeInjurySimulation";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+					text="fa3";
+					synchronizations[]={133,135,106,128,130,100,92,85,22,99,91,29,143,149,0};
+				};
+			};
+		};
+		class Item50
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8179.8188,299.77615,2292.3904};
+					id=212;
+					side="LOGIC";
+					vehicle="Logic";
+					leader=1;
+					skill=0.60000002;
+					text="MyGameLogic";
+				};
+			};
+		};
+		class Item51
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={7950.8428,296.26202,1918.4214};
+					azimut=90;
+					id=215;
+					side="WEST";
+					vehicle="US_Delta_Force_EP1";
+					leader=1;
+					rank="CORPORAL";
+					skill=1;
+					text="Pyro7";
+					init="this setIdentity ""Pyro7""; FO2 = group this; _null=[this] execVM ""markerID.sqf""; this removeWeapon ""NVGoggles""; this moveInGunner avenger; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; _null = [this,180,""COMBAT"",""UP"",true, 10] execVM ""GuardPost.sqf"";";
+				};
+			};
+		};
+		class Item52
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={7947.9897,296.15408,1906.7727};
+					azimut=90;
+					id=216;
+					side="WEST";
+					vehicle="US_Delta_Force_EP1";
+					leader=1;
+					rank="CORPORAL";
+					skill=1;
+					text="Pyro8";
+					init="this setIdentity ""Pyro8""; FO2 = group this; _null=[this] execVM ""markerID.sqf""; this removeWeapon ""NVGoggles""; this moveInGunner crows; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; _null = [this,180,""COMBAT"",""UP"",true, 10] execVM ""GuardPost.sqf"";";
+				};
+			};
+		};
+		class Item53
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8098.9917,293.98669,2130.1169};
+					azimut=-26.677187;
+					id=217;
+					side="LOGIC";
+					vehicle="FunctionsManager";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+				};
+			};
+		};
+		class Item54
+		{
+			side="LOGIC";
+			class Vehicles
+			{
+				items=1;
+				class Item0
+				{
+					position[]={8144.5713,294.19177,2153.1055};
+					azimut=-25.375563;
+					id=218;
+					side="LOGIC";
+					vehicle="Alice2Manager";
+					leader=1;
+					lock="UNLOCKED";
+					skill=0.60000002;
+					init="[this,""ALICE_civilianinit"",[{_null = [_this,""ran"",90,10,west,1,random 0.8] execVM ""ws_assassins.sqf""}]] call BIS_fnc_variableSpaceAdd;";
+				};
+			};
+		};
+		class Item55
+		{
+			side="WEST";
+			class Vehicles
+			{
+				items=2;
+				class Item0
+				{
+					position[]={5773.7051,83.040001,11328.602};
+					azimut=315;
+					id=228;
+					side="WEST";
+					vehicle="USMC_Soldier_Pilot";
+					player="PLAY CDG";
+					leader=1;
+					lock="UNLOCKED";
+					rank="CAPTAIN";
+					skill=1;
+					text="AH1Zp_1";
+					init="this setIdentity ""AH1Zp_1""; AH1Zg = group this; (group this) addVehicle AH1Z; {_x disableAI ""MOVE""} forEach units group this; _null=[AH1Z,group this] execVM ""008\assignToVehiclePos.sqf"";";
+					description="ODA Captain KrawDaddy AH1Zp_1";
+					synchronizations[]={141,140};
+				};
+				class Item1
+				{
+					position[]={5776.8149,83.040001,11328.063};
+					azimut=315;
+					id=229;
+					side="WEST";
+					vehicle="USMC_Soldier_Pilot";
+					player="PLAY CDG";
+					lock="UNLOCKED";
+					rank="LIEUTENANT";
+					skill=1;
+					text="AH1Zp_2";
+					init="this setIdentity ""AH1Zp_2""; AH1Zg = group this; this moveInTurret [AH1Z,[1]];";
+					description="Lieutenant Brainner AH1Zp_2";
+				};
+			};
+			class Waypoints
+			{
+				items=4;
+				class Item0
+				{
+					position[]={5770.0083,83.040001,11325.156};
+					combatMode="RED";
+					speed="NORMAL";
+					combat="COMBAT";
+					class Effects
+					{
+					};
+					timeoutMin=10;
+					timeoutMid=10;
+					timeoutMax=10;
+					showWP="NEVER";
+				};
+				class Item1
+				{
+					position[]={9829.7764,340.30637,2345.2207};
+					completitionRadius=100;
+					speed="FULL";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item2
+				{
+					position[]={11183.009,410.81509,2443.3564};
+					speed="NORMAL";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+				class Item3
+				{
+					position[]={9811.957,339.72095,2349.3074};
+					type="CYCLE";
+					speed="LIMITED";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+				};
+			};
+		};
+	};
+	class Vehicles
+	{
+		items=76;
+		class Item0
+		{
+			position[]={10119.017,342.70221,2243.4128};
+			azimut=449.01199;
+			special="NONE";
+			id=28;
+			side="EMPTY";
+			vehicle="HeliHEmpty";
+			skill=0.60000002;
+			text="LZ_Delta";
+		};
+		class Item1
+		{
+			position[]={11031.698,408.49841,2524.9304};
+			azimut=446.16501;
+			special="NONE";
+			id=84;
+			side="EMPTY";
+			vehicle="HeliHEmpty";
+			skill=0.60000002;
+			text="LZ_Xray";
+		};
+		class Item2
+		{
+			position[]={10056.339,348.25464,2383.8965};
+			azimut=449.01199;
+			special="NONE";
+			id=98;
+			side="EMPTY";
+			vehicle="HeliHEmpty";
+			skill=0.60000002;
+			text="LZ_Bravo";
+		};
+		class Item3
+		{
+			position[]={8262.9131,296.03934,1800.5457};
+			azimut=330;
+			special="NONE";
+			id=107;
+			side="EMPTY";
+			vehicle="HeliH";
+			skill=0.60000002;
+			text="Echo1_hPad1";
+			init="_null=[this,6] execVM ""runwaylights.sqf"";";
+		};
+		class Item4
+		{
+			position[]={8104.2114,296.04001,1947.2966};
+			azimut=60;
+			special="NONE";
+			id=108;
+			side="EMPTY";
+			vehicle="HeliH";
+			skill=0.60000002;
+			text="Kilo6_4H";
+			init="_null=[this,6] execVM ""runwaylights.sqf"";";
+		};
+		class Item5
+		{
+			position[]={8168.1343,296.04001,1984.4541};
+			azimut=60;
+			special="NONE";
+			id=109;
+			side="EMPTY";
+			vehicle="HeliH";
+			skill=0.60000002;
+			text="Kilo6_3H";
+			init="_null=[this,6] execVM ""runwaylights.sqf"";";
+		};
+		class Item6
+		{
+			position[]={8228.4609,296.04001,2019.4609};
+			azimut=60;
+			special="NONE";
+			id=110;
+			side="EMPTY";
+			vehicle="HeliH";
+			skill=0.60000002;
+			text="Kilo6_2H";
+			init="_null=[this,6] execVM ""runwaylights.sqf"";";
+		};
+		class Item7
+		{
+			position[]={8222.9873,296.03323,1776.5752};
+			azimut=330;
+			special="NONE";
+			id=111;
+			side="EMPTY";
+			vehicle="HeliH";
+			skill=0.60000002;
+			text="Echo1_hPad2";
+			init="_null=[this,6] execVM ""runwaylights.sqf"";";
+		};
+		class Item8
+		{
+			position[]={8287.0742,296.04001,2053.3213};
+			azimut=60;
+			special="NONE";
+			id=112;
+			side="EMPTY";
+			vehicle="HeliH";
+			skill=0.60000002;
+			text="Kilo6_1H";
+			init="_null=[this,6] execVM ""runwaylights.sqf"";";
+		};
+		class Item9
+		{
+			position[]={8251.6055,296.04001,2047.4061};
+			azimut=330;
+			id=113;
+			side="EMPTY";
+			vehicle="ATV_US_EP1";
+			skill=0.60000002;
+			init="this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],-99,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],-99,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],-99,false,true,"""",""_this in _target""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""Get In Cargo"",""GetInCargo.sqf"",[],-99,false,true,"""",""""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""];";
+		};
+		class Item10
+		{
+			position[]={8246.6143,296.04001,2045.475};
+			azimut=290;
+			id=114;
+			side="EMPTY";
+			vehicle="ATV_US_EP1";
+			skill=0.60000002;
+			init="this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],-99,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],-99,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],-99,false,true,"""",""_this in _target""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""Get In Cargo"",""GetInCargo.sqf"",[],-99,false,true,"""",""""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""];";
+		};
+		class Item11
+		{
+			position[]={8256.5879,296.04001,2050.3342};
+			azimut=10;
+			id=115;
+			side="EMPTY";
+			vehicle="HMMWV_M998A2_SOV_DES_EP1";
+			skill=0.60000002;
+			init="this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],-99,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],-99,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],-99,false,true,"""",""_this in _target""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""Get In Cargo"",""GetInCargo.sqf"",[],-99,false,true,"""",""""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""];";
+		};
+		class Item12
+		{
+			position[]={8233.373,296.04001,2062.6128};
+			azimut=150;
+			special="NONE";
+			id=118;
+			side="EMPTY";
+			vehicle="USVehicleBox";
+			leader=1;
+			skill=1;
+			init="this allowDamage false; this addAction [""<t color='#668AFF'>Save Loadout</t>"", ""OnRespawnLoadout.sqf"",[],-99,false,true,"""",""((_this distance _target<8) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addAction [""<t color='#668AFF'>Create Preset</t>"", ""createpreset.sqf"",[],-99,false,true,"""",""_this distance _target<8""]; _null=[this] execVM ""ammocrate_filler.sqf"";";
+		};
+		class Item13
+		{
+			position[]={8244.583,296.04001,2053.1255};
+			azimut=330;
+			id=120;
+			side="EMPTY";
+			vehicle="ClutterCutter_small_2_EP1";
+			skill=1;
+		};
+		class Item14
+		{
+			position[]={8247.6221,296.04001,2054.2041};
+			azimut=330;
+			id=121;
+			side="EMPTY";
+			vehicle="ClutterCutter_small_2_EP1";
+			skill=1;
+		};
+		class Item15
+		{
+			position[]={8250.9961,296.04001,2056.2876};
+			azimut=330;
+			id=122;
+			side="EMPTY";
+			vehicle="ClutterCutter_small_2_EP1";
+			skill=1;
+		};
+		class Item16
+		{
+			position[]={8180.561,296.04001,1752.3523};
+			azimut=330;
+			special="NONE";
+			id=123;
+			side="EMPTY";
+			vehicle="HeliH";
+			skill=0.60000002;
+			init="_null=[this,6] execVM ""runwaylights.sqf"";";
+		};
+		class Item17
+		{
+			position[]={8182.9019,296.04001,2039.8156};
+			azimut=150;
+			id=124;
+			side="EMPTY";
+			vehicle="HMMWV_M998A2_SOV_DES_EP1";
+			skill=0.60000002;
+			text="sov2";
+			init="this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],6,false,true,"""",""_this in _target""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],5,false,true,"""",""""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+		};
+		class Item18
+		{
+			position[]={8173.6084,296.04001,2035.1785};
+			azimut=150;
+			id=125;
+			side="EMPTY";
+			vehicle="HMMWV_M998A2_SOV_DES_EP1";
+			skill=0.60000002;
+			text="sov1";
+			init="this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],6,false,true,"""",""_this in _target""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],5,false,true,"""",""""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+		};
+		class Item19
+		{
+			position[]={8235.1582,296.04001,2060.259};
+			azimut=150;
+			id=126;
+			side="EMPTY";
+			vehicle="Misc_Backpackheap_EP1";
+			skill=0.33333331;
+			init="this addAction [""<t color='#FFFFFF'>Get Backpack</t>"",""bon_getbackpack\openmenu.sqf"",[],-99,false,true,"""",""_this distance _target<8""]; this addAction [""<t color='#FFFFFF'>Get Equipment Preset</t>"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],-99,false,true,"""",""_this distance _target<8""]; this allowdamage false; this enableSimulation false;";
+		};
+		class Item20
+		{
+			position[]={8238.3428,296.04001,2058.2473};
+			azimut=150;
+			id=127;
+			side="EMPTY";
+			vehicle="Loudspeakers_EP1";
+			skill=1;
+			text="speaker1";
+			init="_null=[this,4,0.01] execVM ""streetlighter.sqf""; _null=[this,6,0.01] execVM ""streetlighter.sqf""; this addaction [""008 Menu Support"", ""menu.sqf"",[],-99,false,true,"""",""_this distance _target<10""];";
+		};
+		class Item21
+		{
+			position[]={8250.04,296.04001,2064.9624};
+			azimut=150;
+			id=129;
+			side="EMPTY";
+			vehicle="Loudspeakers_EP1";
+			skill=1;
+			text="speaker2";
+			init="_null=[this,4,0.01] execVM ""streetlighter.sqf""; _null=[this,6,0.01] execVM ""streetlighter.sqf""; this addaction [""008 Menu Support"", ""menu.sqf"",[],-99,false,true,"""",""_this distance _target<10""];";
+		};
+		class Item22
+		{
+			position[]={5809.9883,83.040001,11367.572};
+			azimut=315;
+			id=134;
+			side="EMPTY";
+			vehicle="HeliH";
+			leader=1;
+			skill=1;
+			text="Venom1_hPad";
+		};
+		class Item23
+		{
+			position[]={8053.124,296.04001,1971.6066};
+			azimut=150;
+			special="NONE";
+			id=144;
+			side="EMPTY";
+			vehicle="HeliH";
+			skill=0.60000002;
+			text="BIS_transportHeliH";
+			init="_null=[this,6] execVM ""runwaylights.sqf"";";
+		};
+		class Item24
+		{
+			position[]={8053,296.04001,1971.8192};
+			azimut=150;
+			special="NONE";
+			id=145;
+			side="EMPTY";
+			vehicle="HeliH";
+			skill=0.60000002;
+			text="BIS_transportHomeH";
+		};
+		class Item25
+		{
+			position[]={8181.8843,296.14001,2079.7417};
+			azimut=60;
+			id=153;
+			side="EMPTY";
+			vehicle="MASH_EP1";
+			skill=1;
+			text="medical_tent_1";
+			init="this setPos [(getPos this) select 0, (getPos this) select 1, .1]; this enableSimulation false;";
+		};
+		class Item26
+		{
+			position[]={8139.7197,296.12735,2057.0435};
+			azimut=60;
+			id=154;
+			side="EMPTY";
+			vehicle="MASH_EP1";
+			skill=1;
+			init="this setPos [(getPos this) select 0, (getPos this) select 1, .1]; this enableSimulation false;";
+		};
+		class Item27
+		{
+			position[]={5771.5977,83.040001,11323.381};
+			azimut=315;
+			id=155;
+			side="EMPTY";
+			vehicle="HeliH";
+			leader=1;
+			skill=1;
+			text="AH1Z_hPad";
+		};
+		class Item28
+		{
+			position[]={5730.0078,83.040001,11281.128};
+			azimut=315;
+			id=156;
+			side="EMPTY";
+			vehicle="HeliH";
+			leader=1;
+			skill=1;
+			text="A10_hPad";
+		};
+		class Item29
+		{
+			position[]={5729.5718,83.040001,11281.625};
+			azimut=315;
+			id=157;
+			side="EMPTY";
+			vehicle="A10";
+			skill=0.60000002;
+			text="A10";
+			init="this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[A10_hPad],1,false,true,"""",""(alive _target)""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],-99,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],-99,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],-99,false,true,"""",""_this in _target""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+		};
+		class Item30
+		{
+			position[]={5772.1948,83.040001,11322.937};
+			azimut=315;
+			id=158;
+			side="EMPTY";
+			vehicle="AH1Z";
+			skill=0.60000002;
+			text="AH1Z";
+			init="this flyInHeight 120; this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[AH1Z_hPad],1,false,true,"""",""(alive _target)""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],-99,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],-99,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],-99,false,true,"""",""_this in _target""];  this addEventHandler [""Hit"", { private [""_unit"",""_causedBy"",""_damage""];  _unit = _this select 0; _causedBy = _this select 1; _damage = _this select 2; _unit setDamage 0; _unit setVehicleAmmo 1; }]; this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle removeMagazineTurret [""750Rnd_M197_AH1"",[0]];  _vehicle addMagazineTurret [""750Rnd_M197_AH1"",[0]];  _vehicle removeMagazineTurret [""8Rnd_Hellfire"",[0]];  _vehicle addMagazineTurret [""8Rnd_Hellfire"",[0]];  _vehicle removeMagazineTurret [""2Rnd_Sidewinder_AH1Z"",[0]];  _vehicle addMagazineTurret [""2Rnd_Sidewinder_AH1Z"",[0]];  _vehicle setFuel 1;  }];";
+		};
+		class Item31
+		{
+			position[]={8287.9824,296.04001,2053.6646};
+			azimut=60;
+			special="NONE";
+			id=159;
+			side="EMPTY";
+			vehicle="kyo_MH47E_base";
+			leader=1;
+			lock="UNLOCKED";
+			skill=1;
+			text="MH47E_Kilo6_1";
+			init="MH47E_Kilo6_1 flyInHeight 45; this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[Kilo6_1H],1,false,true,"""",""(alive _target) && AltZok""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Player Group GetIn</t>"",""008\getIn\groupGetIn.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+			description="MH-47E Kilo 6-1";
+		};
+		class Item32
+		{
+			position[]={8229.9248,296.04001,2020.0653};
+			azimut=60;
+			special="NONE";
+			id=160;
+			side="EMPTY";
+			vehicle="kyo_MH47E_SRO";
+			leader=1;
+			lock="UNLOCKED";
+			skill=1;
+			text="MH47E_Kilo6_2";
+			init="MH47E_Kilo6_2 flyInHeight 45; this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[Kilo6_2H],1,false,true,"""",""(alive _target) && AltZok""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Player Group GetIn</t>"",""008\getIn\groupGetIn.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+			description="MH-47E Kilo 6-2";
+		};
+		class Item33
+		{
+			position[]={8168.9414,296.04001,1984.6428};
+			azimut=60;
+			special="NONE";
+			id=161;
+			side="EMPTY";
+			vehicle="kyo_MH47E_SRO";
+			leader=1;
+			lock="UNLOCKED";
+			skill=1;
+			text="MH47E_Kilo6_3";
+			init="MH47E_Kilo6_3 flyInHeight 45; this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[Kilo6_3H],1,false,true,"""",""(alive _target) && AltZok""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Player Group GetIn</t>"",""008\getIn\groupGetIn.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+			description="MH-47E Kilo 6-3";
+			synchronizations[]={161};
+		};
+		class Item34
+		{
+			position[]={8105.6519,296.04001,1947.8273};
+			azimut=60;
+			special="NONE";
+			id=162;
+			side="EMPTY";
+			vehicle="kyo_MH47E_Ramp";
+			leader=1;
+			lock="UNLOCKED";
+			skill=1;
+			text="MH47E_Kilo6_4";
+			init="MH47E_Kilo6_4 flyInHeight 45; this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[Kilo6_4H],1,false,true,"""",""(alive _target) && AltZok""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Player Group GetIn</t>"",""008\getIn\groupGetIn.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+			description="MH-47E Kilo 6-4";
+		};
+		class Item35
+		{
+			position[]={8053.5962,296.04001,1970.6794};
+			azimut=150;
+			special="NONE";
+			id=163;
+			side="EMPTY";
+			vehicle="kyo_MH47E_base";
+			leader=1;
+			lock="UNLOCKED";
+			skill=1;
+			text="MH47E_Kilo6_5";
+			init="MH47E_Kilo6_5 flyInHeight 100; this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[BIS_transportHeliH],1,false,true,"""",""(alive _target) && AltZok""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Player Group GetIn</t>"",""008\getIn\groupGetIn.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+			description="MH-47E Kilo 6-5";
+		};
+		class Item36
+		{
+			position[]={5811.0552,83.040001,11366.798};
+			azimut=315;
+			id=174;
+			side="EMPTY";
+			vehicle="UH1Y";
+			leader=1;
+			lock="UNLOCKED";
+			skill=1;
+			text="Venom1";
+			init="Venom1 flyInHeight 100; this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[Venom1_hPad],1,false,true,"""",""(alive _target)""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addAction [""<t color='#00FFFF'>Player Group GetIn</t>"",""008\getIn\groupGetIn.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],-1,false,true,"""",""((_target distance _this) < 30)""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'AWARE';(_this select 2) allowDamage FALSE;(_this select 2) setUnitPos 'MIDDLE';[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;(_this select 1) setUnitPos 'AUTO';};""]; this addAction [""Service"",""x_reload.sqf"",[],6,false,true,"""",""_this in _target""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+			description="Venom-1";
+		};
+		class Item37
+		{
+			position[]={7966.6768,296.04001,1969.9669};
+			azimut=90;
+			id=181;
+			side="EMPTY";
+			vehicle="Stinger_Pod_US_EP1";
+			leader=1;
+			skill=1;
+			text="aa1";
+		};
+		class Item38
+		{
+			position[]={7964.2744,296.04001,1960.0112};
+			azimut=90;
+			special="NONE";
+			id=182;
+			side="EMPTY";
+			vehicle="M252_US_EP1";
+			leader=1;
+			skill=1;
+			text="m1";
+		};
+		class Item39
+		{
+			position[]={7960.7368,296.17319,1948.7053};
+			azimut=90;
+			special="NONE";
+			id=183;
+			side="EMPTY";
+			vehicle="M252_US_EP1";
+			leader=1;
+			skill=1;
+			text="m2";
+		};
+		class Item40
+		{
+			position[]={7957.2329,296.29935,1937.365};
+			azimut=90;
+			special="NONE";
+			id=184;
+			side="EMPTY";
+			vehicle="M252_US_EP1";
+			leader=1;
+			skill=1;
+			text="m3";
+		};
+		class Item41
+		{
+			position[]={7954.0273,296.30225,1926.4298};
+			azimut=90;
+			id=185;
+			side="EMPTY";
+			vehicle="Stinger_Pod_US_EP1";
+			leader=1;
+			skill=1;
+			text="aa2";
+		};
+		class Item42
+		{
+			position[]={8246.3662,296.04001,2055.3086};
+			azimut=150;
+			special="NONE";
+			id=186;
+			side="EMPTY";
+			vehicle="Notebook";
+			leader=1;
+			skill=1;
+			init="this setPos [getPos this select 0, getPos this select 1, (getPos this select 2) +0.89]; this attachTo [table1,[.3,0,0.59]]; this addAction [""End Mission"", ""End_Mission.sqf"",[],99,false,true,"""",""_this distance _target<10""]; this addaction [""008 Menu Support"", ""menu.sqf"",[],-99,false,true,"""",""_this distance _target<10""]; this addaction [""Venom Rotor Hit"", ""VenomRotorHit.sqf"",[],-99,false,true,"""",""_this distance _target<10""]; {_x allowDamage false} forEach (nearestObjects [this, [], 10]);";
+		};
+		class Item43
+		{
+			position[]={8246.7354,296.04001,2055.595};
+			azimut=150;
+			special="NONE";
+			id=187;
+			side="EMPTY";
+			vehicle="FoldTable";
+			lock="UNLOCKED";
+			skill=0.2;
+			text="table1";
+			init="{_x allowDamage false} forEach (nearestObjects [this, [], 10]);";
+		};
+		class Item44
+		{
+			position[]={8246.9922,296.04001,2055.6147};
+			azimut=330;
+			special="NONE";
+			id=188;
+			side="EMPTY";
+			vehicle="SatPhone";
+			skill=0.60000002;
+			init="this setpos[getpos this select 0,getpos this select 1,.89]; this attachTo [table1,[-.28,0,0.59]]; this setDir 180; {_x allowDamage false} forEach (nearestObjects [this, [], 10]);";
+		};
+		class Item45
+		{
+			position[]={8247.6904,296.04001,2053.6069};
+			azimut=330;
+			special="NONE";
+			id=189;
+			side="EMPTY";
+			vehicle="Land_CamoNetVar_NATO_EP1";
+			skill=1;
+			init="{_x allowDamage false} forEach (nearestObjects [this, [], 10]);";
+		};
+		class Item46
+		{
+			position[]={8244.4229,296.04001,2053.2297};
+			azimut=327.71008;
+			id=190;
+			side="EMPTY";
+			vehicle="ClutterCutter_small_2_EP1";
+			skill=1;
+		};
+		class Item47
+		{
+			position[]={8247.4199,296.04001,2054.4353};
+			azimut=327.71008;
+			id=191;
+			side="EMPTY";
+			vehicle="ClutterCutter_small_2_EP1";
+			skill=1;
+		};
+		class Item48
+		{
+			position[]={8250.71,296.04001,2056.6506};
+			azimut=327.71027;
+			id=192;
+			side="EMPTY";
+			vehicle="ClutterCutter_small_2_EP1";
+			skill=1;
+		};
+		class Item49
+		{
+			position[]={8249.9521,296.04001,2049.9246};
+			azimut=330;
+			id=193;
+			side="EMPTY";
+			vehicle="FlagCarrierUSA_EP1";
+			skill=1;
+			text="flag1";
+			init="_null=[this,5,0.01] execVM ""streetlighter.sqf""; {_x allowDamage false} forEach (nearestObjects [this, [], 10]);";
+		};
+		class Item50
+		{
+			position[]={5811.4976,83.040001,11326.225};
+			azimut=43;
+			id=197;
+			side="EMPTY";
+			vehicle="Sign_arrow_down_large_EP1";
+			skill=0.60000002;
+			init="this setPos (this modelToWorld [0,0,2]);";
+		};
+		class Item51
+		{
+			position[]={8171.5952,296.04001,1747.0734};
+			azimut=150;
+			id=198;
+			side="EMPTY";
+			vehicle="US_WarfareBVehicleServicePoint_Base_EP1";
+			skill=0.60000002;
+		};
+		class Item52
+		{
+			position[]={8385.5391,296.04001,2060.2734};
+			azimut=330;
+			id=199;
+			side="EMPTY";
+			vehicle="US_WarfareBVehicleServicePoint_Base_EP1";
+			skill=0.60000002;
+		};
+		class Item53
+		{
+			position[]={8172.7461,296.04001,2046.8374};
+			azimut=60;
+			id=200;
+			side="EMPTY";
+			vehicle="Sign_arrow_down_large_EP1";
+			skill=0.60000002;
+			init="this setPos (this modelToWorld [0,0,2]);";
+		};
+		class Item54
+		{
+			position[]={8181.8584,296.14001,2079.9736};
+			azimut=60;
+			id=201;
+			side="EMPTY";
+			vehicle="Sign_arrow_down_large_EP1";
+			skill=1;
+			text="Locator";
+			init="this setPos (this modelToWorld [0,0,2]);";
+		};
+		class Item55
+		{
+			position[]={8139.7153,296.14001,2057.2664};
+			azimut=60;
+			id=202;
+			side="EMPTY";
+			vehicle="Sign_arrow_down_large_EP1";
+			skill=0.60000002;
+			init="this setPos (this modelToWorld [0,0,2]);";
+		};
+		class Item56
+		{
+			position[]={8291.3213,300.64993,2102.7549};
+			azimut=60;
+			special="NONE";
+			id=203;
+			side="EMPTY";
+			vehicle="USVehicleBox";
+			leader=1;
+			skill=1;
+			init="this allowDamage false; this addAction [""<t color='#668AFF'>Save Loadout</t>"", ""OnRespawnLoadout.sqf"",[],-99,false,true,"""",""((_this distance _target<8) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addAction [""<t color='#668AFF'>Create Preset</t>"", ""createpreset.sqf"",[],-99,false,true,"""",""_this distance _target<8""]; _null=[this] execVM ""ammocrate_filler.sqf""; ";
+		};
+		class Item57
+		{
+			position[]={8293.4053,300.59186,2104.3933};
+			azimut=60;
+			id=204;
+			side="EMPTY";
+			vehicle="Misc_Backpackheap_EP1";
+			skill=0.33333331;
+			init="this addAction [""<t color='#FFFFFF'>Get Backpack</t>"",""bon_getbackpack\openmenu.sqf"",[],-99,false,true,"""",""_this distance _target<8""]; this addAction [""<t color='#FFFFFF'>Get Equipment Preset</t>"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],-99,false,true,"""",""_this distance _target<8""]; this allowdamage false; this enableSimulation false;";
+		};
+		class Item58
+		{
+			position[]={8247.1816,296.04001,2064.2649};
+			azimut=330;
+			id=205;
+			side="EMPTY";
+			vehicle="SignM_FOB_Revolve_EP1";
+			skill=0.60000002;
+			init="this setObjectTexture [0,""images\textures\signs\signm_usmc_airbase_co.paa""];this setPos (this modelToWorld [0,0,.5]);";
+		};
+		class Item59
+		{
+			position[]={8289.9326,300.3876,2105.1738};
+			azimut=150;
+			id=206;
+			side="EMPTY";
+			vehicle="SignM_FOB_Prostejov_EP1";
+			skill=0.60000002;
+			init="this setObjectTexture [0,""images\textures\signs\targets_big_co.paa""];this setPos (this modelToWorld [0,0,.1]);";
+		};
+		class Item60
+		{
+			position[]={8291.7314,300.38538,2106.2163};
+			azimut=150;
+			id=207;
+			side="EMPTY";
+			vehicle="SignM_FOB_Blanik_EP1";
+			skill=0.60000002;
+			init="this setObjectTexture [0,""images\textures\signs\targets_big_co.paa""];this setPos (this modelToWorld [0,0,.1]);";
+		};
+		class Item61
+		{
+			position[]={8266.0371,296.04001,2078.7534};
+			azimut=150;
+			id=208;
+			side="EMPTY";
+			vehicle="HMMWV_Ambulance_DES_EP1";
+			leader=1;
+			lock="UNLOCKED";
+			skill=1;
+			text="Ambulance2";
+			init="this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],-99,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],-99,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],-99,false,true,"""",""_this in _target""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],-99,false,true,"""",""""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+		};
+		class Item62
+		{
+			position[]={8252.4189,296.04001,2070.7061};
+			azimut=150;
+			id=209;
+			side="EMPTY";
+			vehicle="HMMWV_Ambulance_DES_EP1";
+			leader=1;
+			lock="UNLOCKED";
+			skill=1;
+			text="Ambulance1";
+			init="this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],-99,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],-99,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT'""]; this addAction [""Service"",""x_reload.sqf"",[],-99,false,true,"""",""_this in _target""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],-99,false,true,"""",""""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; this addEventHandler [""Hit"", {  private [""_unit"",""causedBy"",""_damage""];  _unit = _this select 0;  _causedBy = _this select 1;  _damage = _this select 2;  _unit setDamage 0;  _unit setVehicleAmmo 1;  _unit setFuel 1;  }];  this addEventHandler [""GetIn"", {  private [""_vehicle"",""_position"",""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];  this addEventHandler [""GetOut"", {  private [""_vehicle"", ""_position"", ""_unit""];  _vehicle = _this select 0;  _position = _this select 1;  _unit = _this select 2;  _vehicle setDamage 0;  _vehicle setVehicleAmmo 1;  _vehicle setFuel 1;  }];";
+		};
+		class Item63
+		{
+			position[]={10726.434,381.61862,2290.3606};
+			azimut=80;
+			special="NONE";
+			id=210;
+			side="EMPTY";
+			vehicle="HeliHEmpty";
+			skill=1;
+			text="LZ_Charlie";
+		};
+		class Item64
+		{
+			position[]={10533.921,441.34961,2673.6523};
+			azimut=80;
+			special="NONE";
+			id=211;
+			side="EMPTY";
+			vehicle="HeliHEmpty";
+			skill=0.60000002;
+			text="LZ_Alpha";
+		};
+		class Item65
+		{
+			position[]={7951.0537,296.23102,1916.2855};
+			azimut=90;
+			id=213;
+			side="EMPTY";
+			vehicle="HMMWV_Avenger_DES_EP1";
+			skill=0.60000002;
+			text="Avenger";
+		};
+		class Item66
+		{
+			position[]={7947.9658,296.13324,1904.6501};
+			azimut=90;
+			id=214;
+			side="EMPTY";
+			vehicle="HMMWV_M998_crows_MK19_DES_EP1";
+			skill=0.60000002;
+			text="CROWS";
+		};
+		class Item67
+		{
+			position[]={10716.818,382.78799,2363.6516};
+			azimut=169;
+			id=219;
+			side="EMPTY";
+			vehicle="GuerillaCacheBox";
+			skill=1;
+			text="Guerilla_Cache";
+			markers[]=
+			{
+				"g_cache_1",
+				"g_cache_2",
+				"g_cache_3",
+				"g_cache_4"
+			};
+			init="this addEventHandler[""killed"", {[_this select 0, _this select 1] execVM ""008\onKilled.sqf""}];";
+		};
+		class Item68
+		{
+			position[]={8109.1016,296.04001,2004.6013};
+			azimut=150;
+			special="NONE";
+			id=220;
+			side="EMPTY";
+			vehicle="HeliH";
+			skill=0.60000002;
+			text="mh_transportHomeH";
+		};
+		class Item69
+		{
+			position[]={8109.0537,296.04001,2004.4236};
+			azimut=150;
+			special="NONE";
+			id=221;
+			side="EMPTY";
+			vehicle="MH6J_EP1";
+			skill=0.60000002;
+			text="MH6J";
+			init="MH6J flyInHeight 50; this setvehiclelock ""unlocked""; this addAction [""Alternate Landing Zone"",""008\altLZ.sqf"",[mh_transportHomeH],1,false,true,"""",""(alive _target) && AltZok""]; this addAction [""Get Equipment Preset"",""bon_loadoutpresets\bon_loadout_presets.sqf"",[],3,false,true,"""",""_this in _target""]; this addAction [""Save Loadout"",""OnRespawnLoadout.sqf"",[],2,false,true,"""",""((_this in _target) and (missionNamespace getVariable """"WeaponRespawn"""" != 4))""]; _null=[this] execVM ""MH47Emgmt.sqf""; this addAction [""<t color='#00FFFF'>Get In Cargo"",""GetInCargo.sqf"",[],-1,false,true,"""",""""]; this addEventHandler [""GetIn"",""(_this select 2) setBehaviour 'CARELESS';(_this select 2) allowDamage FALSE;""]; this addEventHandler [""GetOut"",""(_this select 2) setBehaviour 'COMBAT';(_this select 2) allowDamage FALSE;[(_this select 0),(_this select 2)] spawn {waitUntil {((_this select 1) distance (_this select 0)) > 20;}; (_this select 1) allowDamage TRUE;};""]; ";
+		};
+		class Item70
+		{
+			position[]={8108.3228,296.04001,2005.6014};
+			azimut=60;
+			id=222;
+			side="EMPTY";
+			vehicle="Sign_arrow_down_large_EP1";
+			skill=0.60000002;
+			init="this setPos (this modelToWorld [0,0,4]);";
+		};
+		class Item71
+		{
+			position[]={8003.3115,296.04001,1998.7052};
+			azimut=60;
+			id=223;
+			side="EMPTY";
+			vehicle="Sign_arrow_down_large_EP1";
+			skill=0.60000002;
+			init="this setPos (this modelToWorld [0,0,2]);";
+		};
+		class Item72
+		{
+			position[]={8396.2852,296.04001,1914.5657};
+			azimut=60;
+			id=224;
+			side="EMPTY";
+			vehicle="Sign_arrow_down_large_EP1";
+			skill=0.60000002;
+			init="this setPos (this modelToWorld [0,0,2]);";
+		};
+		class Item73
+		{
+			position[]={8385.6494,296.04001,2059.6655};
+			azimut=60;
+			id=225;
+			side="EMPTY";
+			vehicle="Sign_arrow_down_large_EP1";
+			skill=0.60000002;
+			init="this setPos (this modelToWorld [0,0,2]);";
+		};
+		class Item74
+		{
+			position[]={8171.9121,296.04001,1746.436};
+			azimut=60;
+			id=226;
+			side="EMPTY";
+			vehicle="Sign_arrow_down_large_EP1";
+			skill=0.60000002;
+			init="this setPos (this modelToWorld [0,0,2]);";
+		};
+		class Item75
+		{
+			position[]={8002.6831,296.04001,1998.314};
+			azimut=60;
+			id=227;
+			side="EMPTY";
+			vehicle="US_WarfareBVehicleServicePoint_Base_EP1";
+			skill=0.60000002;
+		};
+	};
+	class Markers
+	{
+		items=42;
+		class Item0
+		{
+			position[]={10128.292,346.86813,2339.6558};
+			name="target_location";
+			text="Target Location";
+			type="hd_objective";
+			colorName="ColorRed";
+		};
+		class Item1
+		{
+			position[]={11032.667,408.53864,2524.9036};
+			name="LZ_Xray";
+			text=" Landing Zone Xray";
+			type="hd_objective";
+			colorName="ColorGreen";
+		};
+		class Item2
+		{
+			position[]={10726.844,381.61624,2290.2783};
+			name="LZ_Charlie";
+			text=" Landing Zone Charlie";
+			type="hd_objective";
+			colorName="ColorGreen";
+		};
+		class Item3
+		{
+			position[]={8351.9463,296.04001,2092.8792};
+			name="start_marker";
+			type="mil_start";
+			colorName="ColorGreen";
+			angle=55;
+		};
+		class Item4
+		{
+			position[]={8351.9072,296.04001,2092.8613};
+			name="respawn_west";
+			type="mil_dot";
+			colorName="ColorGreen";
+			angle=55;
+		};
+		class Item5
+		{
+			position[]={10058.167,348.28952,2383.9697};
+			name="LZ_Bravo";
+			text=" Landing Zone Bravo";
+			type="hd_objective";
+			colorName="ColorGreen";
+		};
+		class Item6
+		{
+			position[]={10120.135,342.72092,2243.1997};
+			name="LZ_Delta";
+			text=" Landing Zone Delta";
+			type="hd_objective";
+			colorName="ColorGreen";
+		};
+		class Item7
+		{
+			position[]={10534.423,441.37698,2673.4854};
+			name="LZ_Alpha";
+			text=" Landing Zone Alpha";
+			type="hd_objective";
+			colorName="ColorGreen";
+		};
+		class Item8
+		{
+			position[]={8248.1963,296.04001,2053.4497};
+			name="fin_marker";
+			type="mil_end";
+			colorName="ColorGreen";
+			angle=150;
+		};
+		class Item9
+		{
+			position[]={8052.9365,296.04001,1971.8511};
+			name="som_transport";
+			type="mil_pickup";
+			colorName="ColorGreen";
+			angle=150;
+		};
+		class Item10
+		{
+			position[]={8181.2944,296.14001,2080.2002};
+			name="medical_tent_1";
+			type="b_med";
+			angle=150;
+		};
+		class Item11
+		{
+			position[]={8259.3828,296.04001,2074.446};
+			name="medical_support";
+			type="b_support";
+			angle=150;
+		};
+		class Item12
+		{
+			position[]={8245.4131,296.04001,2058.5037};
+			name="hq";
+			type="FOB";
+			angle=330;
+		};
+		class Item13
+		{
+			position[]={7968.9043,296.04001,1979.9261};
+			name="mortar_support";
+			type="b_mortar";
+		};
+		class Item14
+		{
+			position[]={8106.3809,296.04001,2010.379};
+			name="maintenance";
+			type="b_maint";
+			angle=152;
+		};
+		class Item15
+		{
+			position[]={8047.4653,296.04001,1981.1798};
+			name="transport";
+			type="b_air";
+			angle=152;
+		};
+		class Item16
+		{
+			position[]={8175.7314,296.04001,1749.4811};
+			name="helicopter_support";
+			type="b_empty";
+			angle=150;
+		};
+		class Item17
+		{
+			position[]={11092.993,416.96851,2576.3779};
+			name="sniper_red_4";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item18
+		{
+			position[]={10238.75,374.44522,1960.2404};
+			name="sniper_red_1";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item19
+		{
+			position[]={9986.2461,379.36844,2012.3887};
+			name="sniper_red_2";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item20
+		{
+			position[]={10424.654,414.37195,2766.1997};
+			name="sniper_green";
+			type="Empty";
+			colorName="ColorGreen";
+		};
+		class Item21
+		{
+			position[]={9831.3457,352.74811,2488.4189};
+			name="sniper_green_1";
+			type="Empty";
+			colorName="ColorGreen";
+		};
+		class Item22
+		{
+			position[]={9536.1807,324.68509,2268.7676};
+			name="sniper_green_2";
+			type="Empty";
+			colorName="ColorGreen";
+		};
+		class Item23
+		{
+			position[]={8680.5605,401.18781,1415.1117};
+			name="sniper_green_3";
+			type="Empty";
+			colorName="ColorGreen";
+		};
+		class Item24
+		{
+			position[]={7450.2822,302.72864,2268.4968};
+			name="sniper_red_3";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item25
+		{
+			position[]={8000.8911,296.04001,2008.39};
+			name="Vehicle_Maintenance";
+			type="b_maint";
+			angle=152;
+		};
+		class Item26
+		{
+			position[]={8392.8721,296.04001,1920.4409};
+			name="maintenance_2_1";
+			type="b_maint";
+			angle=149.5;
+		};
+		class Item27
+		{
+			position[]={10946.321,758.19092,3582.167};
+			name="boot_hill";
+			text="boot_hill";
+			type="Empty";
+		};
+		class Item28
+		{
+			position[]={8383.5488,296.04001,2058.9448};
+			name="jet_support";
+			type="b_empty";
+			angle=240;
+		};
+		class Item29
+		{
+			position[]={10709.791,381.92047,2347.2568};
+			name="hvt_3";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item30
+		{
+			position[]={10991.035,415.8588,2612.4087};
+			name="hvt_1";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item31
+		{
+			position[]={9996.9219,341.51184,2238.2793};
+			name="hvt_2";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item32
+		{
+			position[]={8108.9575,296.04001,2004.8207};
+			name="mh_transport";
+			type="mil_pickup";
+			colorName="ColorGreen";
+			angle=150;
+		};
+		class Item33
+		{
+			position[]={11031.745,409.12662,2396.9006};
+			name="hvt_4";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item34
+		{
+			position[]={10733.876,383.90985,2326.509};
+			name="hvt1";
+			type="mil_arrow2";
+			a=0.25;
+			b=0.5;
+		};
+		class Item35
+		{
+			position[]={10736.729,387.93512,2326.052};
+			name="hvt2";
+			type="mil_arrow2";
+			a=0.25;
+			b=0.5;
+		};
+		class Item36
+		{
+			position[]={10739.24,387.97879,2325.5957};
+			name="hvt3";
+			type="mil_arrow2";
+			a=0.25;
+			b=0.5;
+		};
+		class Item37
+		{
+			position[]={10741.521,388.05942,2324.9106};
+			name="hvt4";
+			type="mil_arrow2";
+			a=0.25;
+			b=0.5;
+		};
+		class Item38
+		{
+			position[]={10720.229,383.33185,2362.5012};
+			name="g_cache_1";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item39
+		{
+			position[]={10732.24,383.44131,2319.0027};
+			name="g_cache_2";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item40
+		{
+			position[]={10711.466,382.09872,2330.6538};
+			name="g_cache_3";
+			type="Empty";
+			colorName="ColorRed";
+		};
+		class Item41
+		{
+			position[]={10703.73,381.34958,2337.0493};
+			name="g_cache_4";
+			type="Empty";
+			colorName="ColorRed";
+		};
+	};
+	class Sensors
+	{
+		items=93;
+		class Item0
+		{
+			position[]={8215.6738,353.72098,2894.4512};
+			a=0;
+			b=0;
+			interruptable=1;
+			age="UNKNOWN";
+			text="LAUNCH OPERATION";
+			expCond="(Alpha_loaded and Bravo_loaded and Charlie_loaded and Delta_loaded and LaunchOperation)";
+			class Effects
+			{
+			};
+			synchronizations[]={11,12,14,15,16};
+		};
+		class Item1
+		{
+			position[]={10709.599,381.89291,2351.2092};
+			a=140;
+			b=140;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (""Man"" countType thislist > 0)";
+			expActiv="""hvt1"" setMarkerAlpha 1;""hvt2"" setMarkerAlpha 1;""hvt3"" setMarkerAlpha 1;""hvt4"" setMarkerAlpha 1;";
+			class Effects
+			{
+			};
+			synchronizations[]={27};
+		};
+		class Item2
+		{
+			position[]={11012.394,405.13177,2477.9846};
+			a=120;
+			b=120;
+			activationBy="EAST";
+			activationType="NOT PRESENT";
+			interruptable=1;
+			age="UNKNOWN";
+			class Effects
+			{
+			};
+			synchronizations[]={5};
+		};
+		class Item3
+		{
+			position[]={11015.47,405.41736,2477.9419};
+			a=60;
+			b=60;
+			activationBy="WEST";
+			timeoutMin=70;
+			timeoutMid=70;
+			timeoutMax=70;
+			interruptable=1;
+			age="UNKNOWN";
+			text="Launch Extraction!";
+			expCond="this and ((taskState tskRTB) == ""ASSIGNED"") and (!(alive leader Command) or (leader Command in thisList)) and (!(alive leader Venom) or (leader Venom in thisList)) and (!(alive leader Delta1) or (leader Delta1 in thisList))";
+			expActiv="MH47E_Kilo6_1 flyInHeight 50; if (!isEngineOn MH47E_Kilo6_1) then { MH47E_Kilo6_1 engineOn true; (driver MH47E_Kilo6_1) action [""engineOn"", MH47E_Kilo6_1];};_null=[""<t color='#2cb88e' size='1'>Exfil and Return to Base!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+			synchronizations[]={6};
+		};
+		class Item4
+		{
+			position[]={8215.3604,357.67883,2821.5574};
+			a=0;
+			b=0;
+			activationBy="DELTA";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="TELEPORT TOGGLE";
+			expActiv="_null=[] spawn { if (GroupCheck) then {GroupCheck = false; publicVariable ""GroupCheck""; hintSilent ""Player Teleport is ON"";   uisleep 2; hintSilent """"; execVM ""onMapClickTeleportPlayer.sqf"";} else {GroupCheck = true; publicVariable ""GroupCheck""; hintSilent ""Group Teleport is ON""; uisleep 2; hintSilent """"; execVM ""onMapClickTeleportGroup.sqf"";};};";
+			class Effects
+			{
+			};
+		};
+		class Item5
+		{
+			position[]={8215.4385,360.53223,2772.2896};
+			a=0;
+			b=0;
+			activationBy="FOXTROT";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="ICONS ON/OFF";
+			expActiv="if (groupIconsVisible select 0 or groupIconsVisible select 1) then {setGroupIconsVisible [false,false]; player globalChat ""Military Icons OFF""} else {setGroupIconsVisible [true,true]; player globalChat ""Military Icons ON""};";
+			class Effects
+			{
+				titleEffect="PLAIN DOWN";
+			};
+		};
+		class Item6
+		{
+			position[]={8215.1797,365.41336,2677.3872};
+			a=0;
+			b=0;
+			activationBy="JULIET";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="NEAREST ENEMY";
+			expActiv="_null = [] execVM ""targetsArray.sqf"";";
+			class Effects
+			{
+			};
+		};
+		class Item7
+		{
+			position[]={8163.7832,353.19788,2701.2012};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="SECOP";
+			expActiv="[[""transport"", ""aerial_reconnaissance"", ""supply_drop"", ""tactical_airstrike"", ""artillery_barrage"", ""gunship_run""], player] call BIS_SOM_addSupportRequestFunc;";
+			class Effects
+			{
+			};
+		};
+		class Item8
+		{
+			position[]={8215.9932,354.87515,2870.7693};
+			a=0;
+			b=0;
+			activationBy="BRAVO";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="MUSIC + VOLUME";
+			expActiv="if (musicVolume > 0) then { 1 fadeMusic 0; player globalChat ""Music volume - 0""; } else { 1 fadeMusic 1; player globalChat ""Music volume - 1""; _nul=[] execVM ""nextSong.sqf""; };";
+			class Effects
+			{
+			};
+		};
+		class Item9
+		{
+			position[]={8190.9531,359.64996,2724.54};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="SET MINUTE TIME";
+			expActiv="if (set_m_time) then { player globalChat ""Player set time done""; set_m_time=false;publicVariable ""set_m_time""; } else { player globalChat ""Player setting time""; set_m_time=true;publicVariable ""set_m_time""; _null=[] spawn {while {set_m_time} do { skipTime 0.00333; sleep 0.1; };};};";
+			class Effects
+			{
+			};
+		};
+		class Item10
+		{
+			position[]={8214.707,362.16336,2748.5764};
+			a=0;
+			b=0;
+			activationBy="GOLF";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="SET HOUR TIME";
+			expActiv="if (set_h_time) then { player globalChat ""Player set time done""; set_h_time=false;publicVariable ""setTime""; } else { player globalChat ""Player setting time""; set_h_time=true;publicVariable ""set_h_time""; _null=[] spawn {while {set_h_time} do { skipTime 1; sleep 1; };};};";
+			class Effects
+			{
+			};
+		};
+		class Item11
+		{
+			position[]={8215.8037,359.42752,2796.9336};
+			a=0;
+			b=0;
+			activationBy="ECHO";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="WEATHER-CHECK TOGGLE";
+			expActiv="_null=[] spawn { if (WeatherCheck) then {WeatherCheck = false; publicVariable ""WeatherCheck""; hintSilent ""Weather Check is OFF""; uisleep 2; hintSilent """";} else {WeatherCheck = true; publicVariable ""WeatherCheck""; hintSilent ""Weather Check is ON""; uisleep 2; hintSilent """";};};";
+			class Effects
+			{
+				titleEffect="PLAIN DOWN";
+			};
+		};
+		class Item12
+		{
+			position[]={8294.3945,372.38571,2846.4141};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="MAPCLICK TASK";
+			expActiv="if (shownMap) then {openMap true}; player globalChat ""Click on map to task""; _null=[] spawn { _null = [] execVM ""taskCreate.sqf""; };";
+			class Effects
+			{
+			};
+		};
+		class Item13
+		{
+			position[]={8190.7734,360.72708,2701.3638};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="DelVeh - SetDam";
+			expActiv="deletevehicle cursortarget; player setdamage 1;";
+			class Effects
+			{
+			};
+		};
+		class Item14
+		{
+			position[]={8262.9404,296.03931,1800.583};
+			a=4;
+			b=4;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""Helicopter"" countType thislist  > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item15
+		{
+			position[]={8266.1484,367.32028,2846.7307};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expActiv="_null=[]execvm ""createpreset.sqf""; hintSilent format [""Moon Intensity: %1"",moonIntensity];";
+			class Effects
+			{
+			};
+		};
+		class Item16
+		{
+			position[]={8237.8135,305.16183,2071.0959};
+			a=1000;
+			b=1000;
+			activationBy="EAST";
+			repeating=1;
+			timeoutMin=5;
+			timeoutMid=5;
+			timeoutMax=5;
+			interruptable=1;
+			age="UNKNOWN";
+			text="SIRENA";
+			expCond="this and playerInArea";
+			expActiv="speaker1 say3d ""Sirena""; _null=[] spawn {hintSilent parseText format [""<t color='#ff0000' size='2.0'>Red Alert !</t>""];}; _null=[] execVM ""revealEnemy.sqf"";";
+			class Effects
+			{
+			};
+		};
+		class Item17
+		{
+			position[]={8222.9902,296.0332,1776.5962};
+			a=4;
+			b=4;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""Helicopter"" countType thislist  > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item18
+		{
+			position[]={8180.5435,296.04001,1752.3783};
+			a=4;
+			b=4;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""Helicopter"" countType thislist > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item19
+		{
+			position[]={8104.2998,296.04001,1947.2841};
+			a=4;
+			b=4;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""Helicopter"" countType thislist  > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item20
+		{
+			position[]={8168.1396,296.04001,1984.4149};
+			a=4;
+			b=4;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""Helicopter"" countType thislist  > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item21
+		{
+			position[]={8228.5068,296.04001,2019.4437};
+			a=4;
+			b=4;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""Helicopter"" countType thislist  > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item22
+		{
+			position[]={8287.1357,296.04001,2053.3137};
+			a=4;
+			b=4;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""Helicopter"" countType thislist > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item23
+		{
+			position[]={8266.6533,370.99551,2820.916};
+			a=0;
+			b=0;
+			timeoutMin=16;
+			timeoutMid=16;
+			timeoutMax=16;
+			interruptable=1;
+			age="UNKNOWN";
+			expActiv="_null=[] spawn {titleText [""To Start The Mission, Get In Your Vehicle!"", ""PLAIN DOWN""]; sleep 10; titleText [""line1\nline2\nline3"", ""PLAIN DOWN""]; sleep 10; titleText [format [""CURRENT SCORE: %1"",scoreSide West - scoreSide East],""PLAIN DOWN""]; sleep 10; titleText [format [""Wind: %1\nRain: %2\nOvercast: %3\nFog: %4\n"",wind,rain,overcast,fog],""PLAIN DOWN""];};";
+			class Effects
+			{
+			};
+		};
+		class Item24
+		{
+			position[]={8215.2539,364.40826,2724.4941};
+			a=0;
+			b=0;
+			activationBy="HOTEL";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="STAT RESPAWN TOGGLE";
+			expActiv="_null=[] spawn { if (LeaderRespawn) then {LeaderRespawn=false; publicVariable ""LeaderRespawn""; hintSilent ""Stat Respawn is ON""; uisleep 2; hintSilent """";if (shownMap) then {openMap true}; player globalChat ""Click on map to place stationary respawn marker"";  onMapSingleClick ""deleteMarker 'respawn_west'; LeaderRespawn=false;publicVariable 'LeaderRespawn'; _marker = createmarker ['respawn_west',_pos]; 'respawn_west' setMarkerType 'Dot';  'respawn_west' setMarkerSize [1, 1]; 'respawn_west' setMarkerDir 0.9999; 'respawn_west' setMarkerColor 'ColorGreen'; 'respawn_west' setMarkerText 'Stat Respawn';  openMap false; true; onMapSingleClick '';"";} else {LeaderRespawn=true; publicVariable ""LeaderRespawn""; hintSilent ""Leader Respawn is ON""; uisleep 2; hintSilent """";execVM ""OnLeaderRespawn.sqf"";};};";
+			class Effects
+			{
+			};
+		};
+		class Item25
+		{
+			position[]={8214.9404,365.31174,2701.6938};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="HALO SUPPORT";
+			expActiv="_null=[] execVM ""haloOperation.sqf""; hint ""HALO SUPPORT\nAVAILABLE"";";
+			class Effects
+			{
+			};
+		};
+		class Item26
+		{
+			position[]={8140.373,338.63144,2893.6816};
+			a=0;
+			b=0;
+			timeoutMin=30;
+			timeoutMid=30;
+			timeoutMax=30;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="StartedMission";
+			expActiv="AltZok = true; publicVariable ""AltZok""; hintSilent parseText format [""<t color='#00FF00' size='1.0'>Alternate Helicopter LZ Available Now!</t>""];";
+			class Effects
+			{
+			};
+		};
+		class Item27
+		{
+			position[]={8053.082,296.04001,1971.5919};
+			a=4;
+			b=4;
+			angle=90;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""Helicopter"" countType thislist  > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item28
+		{
+			position[]={8238.7002,309.03305,2069.2253};
+			a=1000;
+			b=1000;
+			activationBy="GUER";
+			repeating=1;
+			timeoutMin=10;
+			timeoutMid=10;
+			timeoutMax=10;
+			interruptable=1;
+			age="UNKNOWN";
+			text="SIRENA";
+			expCond="this and playerInArea";
+			expActiv="speaker2 say3d ""Sirena""; _null=[] spawn {hintSilent parseText format [""<t color='#00FF00' size='2.0'>Guerilla Alert !</t>""];}; _null=[] execVM ""revealEnemy.sqf"";";
+			class Effects
+			{
+			};
+		};
+		class Item29
+		{
+			position[]={8190.6563,352.57571,2796.5178};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="ONGROUPICONCLICK";
+			expActiv="_null=[] spawn { if (shownMap) then {openMap true}; WeatherCheck = true; publicVariable ""WeatherCheck""; titleText [""To Get Group Info, Use Your Radio To Turn On Group Icons! '0-0-6' -> 'Radio' -> 'ICONS ON/OFF!'"", ""PLAIN DOWN""]; sleep 10; titleText [""LeftClick On Group Icons To Get Info"", ""PLAIN DOWN""]; sleep 10; titleText [""Alt-LeftClick On Group Icons To Get Camera View"", ""PLAIN DOWN""]; };";
+			class Effects
+			{
+				titleEffect="PLAIN DOWN";
+			};
+		};
+		class Item30
+		{
+			position[]={8236.6855,300.59451,2073.3208};
+			a=1000;
+			b=1000;
+			activationBy="WEST";
+			repeating=1;
+			timeoutMin=5;
+			timeoutMid=5;
+			timeoutMax=5;
+			interruptable=1;
+			age="UNKNOWN";
+			text="SIRENA";
+			name="PlayerTrigger";
+			expCond="this and vehicle player in thisList";
+			expActiv="playerInArea = true; publicVariable ""playerInArea"";";
+			expDesactiv="playerInArea = false; publicVariable ""playerInArea"";";
+			class Effects
+			{
+			};
+		};
+		class Item31
+		{
+			position[]={8107.96,296.04001,2006.7094};
+			a=14;
+			b=14;
+			angle=62.5;
+			rectangular=1;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""LandVehicle"" countType thislist  > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item32
+		{
+			position[]={8241.9746,367.10666,2796.9253};
+			a=0;
+			b=0;
+			repeating=1;
+			timeoutMin=5;
+			timeoutMid=5;
+			timeoutMax=5;
+			interruptable=1;
+			age="UNKNOWN";
+			text="Weather";
+			expCond="WeatherCheck";
+			expActiv="_null= [] spawn { while {alive player and WeatherCheck} do { uisleep 2; hintSilent format [""Date: %1\nOvercast: %2\nRain: %3\nFog: %4\nWind: %5"",date,overcast,rain,fog,wind]; copytoclipboard format [""Date: %1\nOvercast: %2\nRain: %3\nFog: %4\nWind: %5"",date,overcast,rain,fog,wind]; uisleep 10; hintSilent """"; uisleep 10; }; };";
+			class Effects
+			{
+			};
+		};
+		class Item33
+		{
+			position[]={8163.542,343.9071,2894.1719};
+			a=0;
+			b=0;
+			timeoutMin=4;
+			timeoutMid=4;
+			timeoutMax=4;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(Alpha_loaded and Bravo_loaded and Charlie_loaded and Delta_loaded)";
+			expActiv="hintSilent parseText format [""<t color='#00FF00' size='1.0'>All Groups Loaded!</t>""]; Kilo6_1d=leader Kilo6_1; Kilo6_1d globalChat format [""%1 'Start the Mission!'"",Kilo6_1d]; Kilo6_2d=leader Kilo6_2; Kilo6_2d globalChat format [""%1 'Onward!'"",Kilo6_2d]; Kilo6_3d=leader Kilo6_3; Kilo6_3d globalChat format [""%1 'Let's Move!'"",Kilo6_3d]; Kilo6_4d=leader Kilo6_4; Kilo6_4d globalChat format [""%1 'To The Hunt!'"",Kilo6_4d]; Kilo6_5d=leader Kilo6_5; Kilo6_5d globalChat format [""%1 'Woot!'"",Kilo6_5d];";
+			class Effects
+			{
+			};
+		};
+		class Item34
+		{
+			position[]={8163.8467,346.06812,2796.3586};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="WINDSHIELD WIPER TOGGLE";
+			expActiv="_null=[] spawn { if ((vehicle player) getVariable [""kyo_wipersOn"", false]) then {((vehicle player) setVariable [""kyo_wipersOn"", false]);[(vehicle player), false] execVM ""animateWipers.sqf""; hintSilent ""Windshield Wipers turned OFF""; uisleep 10; hintSilent """";} else {((vehicle player) setVariable [""kyo_wipersOn"", true]);[vehicle player, true] execVM ""animateWipers.sqf""; hintSilent ""Windshield Wipers turned ON""; uisleep 10; hintSilent """";};};";
+			class Effects
+			{
+				titleEffect="PLAIN DOWN";
+			};
+		};
+		class Item35
+		{
+			position[]={7999.5283,296.04001,2010.5508};
+			a=14;
+			b=14;
+			angle=61;
+			rectangular=1;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""LandVehicle"" countType thislist  > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item36
+		{
+			position[]={8389.501,296.04001,1925.2322};
+			a=14;
+			b=14;
+			angle=57.5;
+			rectangular=1;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="""LandVehicle"" countType thislist > 0";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item37
+		{
+			position[]={8248.1709,296.04001,2053.0068};
+			a=10;
+			b=10;
+			activationBy="WEST";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and vehicle player in thisList and ((taskState tskClearVillage) == ""SUCCEEDED"")";
+			expActiv="_null=[""<t color='#2cb88e' size='1'>Walk up to the notebook under the Camo-Netting and Click End Mission</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+				soundDet="crow2";
+			};
+		};
+		class Item38
+		{
+			position[]={10124.221,347.30936,2358.8672};
+			a=260;
+			b=260;
+			activationBy="EAST";
+			interruptable=1;
+			age="UNKNOWN";
+			class Effects
+			{
+			};
+		};
+		class Item39
+		{
+			position[]={10121.677,347.16678,2358.8252};
+			a=260;
+			b=260;
+			activationBy="EAST";
+			interruptable=1;
+			type="SWITCH";
+			age="UNKNOWN";
+			expCond="this and (""Man"" countType thislist < 3) and ((taskState tskInsertLZ) == ""SUCCEEDED"")";
+			expActiv="tskClearVillage setTaskState ""SUCCEEDED"";taskHint [""Clear Taliban Held Village"", [0, 0, 1, 1], ""taskDone""];missionNamespace setVariable [""tskClearVillagepv"",4]; _null=[] execVM ""jointOperation.sqf"";";
+			class Effects
+			{
+			};
+			synchronizations[]={20,21,22,23};
+		};
+		class Item40
+		{
+			position[]={8172.5386,296.04001,2047.2673};
+			a=5;
+			b=8;
+			angle=60;
+			rectangular=1;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and player in thislist";
+			expActiv="hintSilent ""Heal test in 10 seconds..."";";
+			class Effects
+			{
+			};
+		};
+		class Item41
+		{
+			position[]={8172.4263,296.04001,2047.3232};
+			a=5;
+			b=8;
+			angle=60;
+			rectangular=1;
+			activationBy="ANY";
+			repeating=1;
+			timeoutMin=10;
+			timeoutMid=10;
+			timeoutMax=10;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and player in thislist";
+			expActiv="player setdamage (getdammage player + .2); if (getdammage player > .4) then {player setUnconscious true;[] execVM ""HealPlayer.sqf"";}; hintSilent format [""%1! Need more damage...do again!"",getdammage player];";
+			class Effects
+			{
+			};
+		};
+		class Item42
+		{
+			position[]={5811.6631,83.040001,11326.397};
+			a=5;
+			b=8;
+			angle=43;
+			rectangular=1;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and player in thislist";
+			expActiv="hintSilent ""Heal test in 10 seconds..."";";
+			class Effects
+			{
+			};
+		};
+		class Item43
+		{
+			position[]={5811.5508,83.040001,11326.453};
+			a=5;
+			b=8;
+			angle=43;
+			rectangular=1;
+			activationBy="ANY";
+			repeating=1;
+			timeoutMin=10;
+			timeoutMid=10;
+			timeoutMax=10;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and player in thislist";
+			expActiv="player setdamage (getdammage player + .2); if (getdammage player > .4) then {player setUnconscious true;[] execVM ""HealPlayer.sqf"";}; hintSilent format [""%1! Need more damage...do again!"",getdammage player];";
+			class Effects
+			{
+			};
+		};
+		class Item44
+		{
+			position[]={10058.223,348.21191,2382.9475};
+			a=30;
+			b=30;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (""Man"" countType thislist > 1)";
+			expActiv="tskInsertLZ setTaskState ""SUCCEEDED"";taskHint [""Insert at LZ"", [0, 0, 1, 1], ""taskDone""];missionNamespace setVariable [""tskInsertLZpv"",4];tskClearVillage setTaskState ""ASSIGNED"";taskHint [""Clear Taliban Held Village"", [0, 1, 0, 1], ""taskCurrent""];missionNamespace setVariable [""tskClearVillagepv"",3];player setCurrentTask tskClearVillage; deleteVehicle LZ_Bravo;";
+			class Effects
+			{
+			};
+		};
+		class Item45
+		{
+			position[]={8235.7119,300.55243,2075.741};
+			a=1000;
+			b=1000;
+			activationBy="WEST";
+			repeating=1;
+			timeoutMin=5;
+			timeoutMid=5;
+			timeoutMax=5;
+			interruptable=1;
+			age="UNKNOWN";
+			text="RAZOR ENTRANCE";
+			expCond="this and venom1 in thisList";
+			expActiv="setWind [6.25, -6.25, true];hintSilent parseText format [""<t color='#00FF00' size='1.0'>Razor in for landing!</t>""];";
+			class Effects
+			{
+			};
+		};
+		class Item46
+		{
+			position[]={8288,301.53909,2099.3645};
+			a=4;
+			b=8;
+			angle=60;
+			rectangular=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="VenomTailRotorDamage";
+			expCond="this and ((taskState tskInsertLZ) == ""ASSIGNED"") and ((""Man"" countType thislist > 0) and (getpos (thislist select 0) select 2 < 1))";
+			expActiv="axident={waitUntil {(venom1 distance LZ_Xray) < 400}; venom1 setHit [""mala vrtule"", 1];_flr = ""flare"" camCreate (position venom1);_null=[""<t color='#2cb88e' size='1'>Razor's helicopter has been damaged!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;};_null=[]spawn axident;hintSilent parseText format [""<br/><t color='#00FF00' size='1.0'>Razor in for rough landing!</t>""];";
+			class Effects
+			{
+			};
+		};
+		class Item47
+		{
+			position[]={10126.887,347.42038,2358.8298};
+			a=260;
+			b=260;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and ((MH47E_Kilo6_1 in thislist) or (MH47E_Kilo6_2 in thislist) or (MH47E_Kilo6_3 in thislist) or (MH47E_Kilo6_4 in thislist))";
+			expActiv="setWind [-6.25, 0, true];";
+			class Effects
+			{
+			};
+		};
+		class Item48
+		{
+			position[]={10129.444,347.51831,2358.7998};
+			a=260;
+			b=260;
+			timeoutMin=10;
+			timeoutMid=10;
+			timeoutMax=10;
+			interruptable=1;
+			age="UNKNOWN";
+			expActiv="{ if (side _x == east) then { _x setdamage 1 } } foreach allunits; hint ""dead"";";
+			class Effects
+			{
+			};
+		};
+		class Item49
+		{
+			position[]={10712.412,382.23685,2351.1489};
+			a=10;
+			b=10;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and ((""Man"" countType thislist) > 0)";
+			expActiv="hintSilent parseText format [""<t color='#00FF00' size='2.0'>GUERILLA CACHE IN THE AREA!</t>""];tskDGC = player createSimpleTask [""DESTROY GUERILLA CACHE""]; tskDGC setSimpleTaskDestination (position GUERILLA_CACHE); tskDGC setSimpleTaskDescription[ ""DESTROY GUERILLA CACHE"", ""GUERILLA CACHE"", ""GUERILLA CACHE""]; tskDGC setTaskState ""CREATED""; taskHint [""DESTROY GUERILLA CACHE"", [0, 1, 0, 1], ""taskCurrent""];missionNamespace setVariable [""tskDGCpv"",3];";
+			class Effects
+			{
+			};
+			synchronizations[]={24};
+		};
+		class Item50
+		{
+			position[]={8215.8594,352.0358,2918.8325};
+			a=0;
+			b=0;
+			interruptable=1;
+			age="UNKNOWN";
+			text="LAUNCH OPERATION";
+			expCond="Alpha_loaded and Bravo_loaded and Charlie_loaded and Delta_loaded";
+			expActiv="if (Alpha_loaded and Bravo_loaded and Charlie_loaded and Delta_loaded) then { _null=[] execVM ""LaunchOperation.sqf"";            LaunchOperation=true;publicVariable ""LaunchOperation""} else {hintSilent parseText format [""<t color='#00FF00' size='1.0'>All Groups Not Loaded Yet!</t>""]};              ";
+			class Effects
+			{
+			};
+		};
+		class Item51
+		{
+			position[]={10715.237,382.58087,2351.2515};
+			a=0;
+			b=0;
+			activationType="NOT PRESENT";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="!alive hvt1 && !alive hvt2 && !alive hvt3 && !alive hvt4";
+			expActiv="tskElimHVT setTaskState ""SUCCEEDED"";taskHint [""Eliminate High Value Targets"", [0, 0, 1, 1], ""taskDone""];missionNamespace setVariable [""tskElimHVTpv"",4];";
+			class Effects
+			{
+			};
+		};
+		class Item52
+		{
+			position[]={10717.941,382.91489,2351.2783};
+			a=0;
+			b=0;
+			timeoutMin=20;
+			timeoutMid=20;
+			timeoutMax=20;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="alive hvt1 || alive hvt2 || alive hvt3 || alive hvt4";
+			expActiv="taskHint [""Eliminate High Value Targets"", [0, 1, 0, 1], ""taskCurrent""];missionNamespace setVariable [""tskElimHVTpv"",3];player setCurrentTask tskElimHVT;""hvt1"" setMarkerAlpha 0;""hvt2"" setMarkerAlpha 0;""hvt3"" setMarkerAlpha 0;""hvt4"" setMarkerAlpha 0;";
+			class Effects
+			{
+			};
+		};
+		class Item53
+		{
+			position[]={8247.6201,296.04001,2051.3525};
+			a=12;
+			b=12;
+			angle=-12.7285;
+			activationBy="CIV";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (faction (thisList select 0) == ""bis_tk_civ"")";
+			class Effects
+			{
+				soundDet="skylark";
+			};
+		};
+		class Item54
+		{
+			position[]={8248.0215,296.04001,2051.5635};
+			a=12;
+			b=12;
+			angle=-12.7285;
+			activationBy="WEST";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (faction (thisList select 0) == ""bis_ger"") ";
+			expActiv="_null=[thisList select 0] execVM ""flag_manager.sqf"";";
+			class Effects
+			{
+				soundDet="OwlSfx";
+			};
+		};
+		class Item55
+		{
+			position[]={8249.2227,296.04001,2052.2622};
+			a=12;
+			b=12;
+			angle=-12.7285;
+			activationBy="GUER";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (faction (thisList select 0) == ""pmc_baf"")";
+			expActiv="_null=[thisList select 0] execVM ""flag_manager.sqf"";";
+			class Effects
+			{
+				soundDet="forestlark";
+			};
+		};
+		class Item56
+		{
+			position[]={8248.417,296.04001,2051.8069};
+			a=12;
+			b=12;
+			angle=-12.7285;
+			activationBy="WEST";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (faction (thisList select 0) == ""bis_us"") ";
+			expActiv="_null=[thisList select 0] execVM ""flag_manager.sqf"";";
+			class Effects
+			{
+				soundDet="jay";
+			};
+		};
+		class Item57
+		{
+			position[]={8249.6328,296.04001,2052.4543};
+			a=12;
+			b=12;
+			angle=-12.7285;
+			activationBy="EAST";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (faction (thisList select 0) == ""ru"")";
+			expActiv="_null=[thisList select 0] execVM ""flag_manager.sqf"";";
+			class Effects
+			{
+				soundDet="nightingale";
+			};
+		};
+		class Item58
+		{
+			position[]={8248.8193,296.04001,2052.0073};
+			a=12;
+			b=12;
+			angle=-12.7285;
+			activationBy="WEST";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (faction (thisList select 0) == ""usmc"") ";
+			expActiv="_null=[thisList select 0] execVM ""flag_manager.sqf"";";
+			class Effects
+			{
+				soundDet="hedgesparrow";
+			};
+		};
+		class Item59
+		{
+			position[]={11010.822,404.97324,2477.9746};
+			a=120;
+			b=120;
+			activationBy="WEST";
+			activationType="NOT PRESENT";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and ((taskState tskRTB) == ""ASSIGNED"")";
+			expActiv="tskExvillLZ setTaskState ""SUCCEEDED"";taskHint [""Exfil at LZ Xray"", [0, 1, 0, 1], ""taskDone""];missionNamespace setVariable [""tskExvillLZpv"",4];player setCurrentTask tskRTB;";
+			class Effects
+			{
+			};
+		};
+		class Item60
+		{
+			position[]={10132.003,347.61859,2358.7947};
+			a=260;
+			b=260;
+			activationBy="WEST";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and ((taskState tskClearVillage) == ""SUCCEEDED"") and (!(alive leader Alpha1) or (leader Alpha1 in thisList)) and (!(alive leader Bravo1) or (leader Bravo1 in thisList)) and (!(alive leader Charlie1) or (leader Charlie1 in thisList)) and (!(alive leader Delta1) or (leader Delta1 in thisList))";
+			expActiv="tskExvillLZ setTaskState ""ASSIGNED""; missionNamespace setVariable [""tskExvillLZpv"",3];player setCurrentTask tskExvillLZ;taskHint [""Exfil at LZ Xray"", [0, 1, 0, 1], ""taskCurrent""]; { _x setBehaviour ""AWARE"" } forEach allUnits;";
+			class Effects
+			{
+			};
+			synchronizations[]={25};
+		};
+		class Item61
+		{
+			position[]={10119.177,342.71167,2245.9487};
+			a=30;
+			b=30;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (""Man"" countType thislist > 1)";
+			expActiv="tskInsertLZ setTaskState ""SUCCEEDED"";taskHint [""Insert at LZ"", [0, 0, 1, 1], ""taskDone""];missionNamespace setVariable [""tskInsertLZpv"",4];tskClearVillage setTaskState ""ASSIGNED"";taskHint [""Clear Taliban Held Village"", [0, 1, 0, 1], ""taskCurrent""];missionNamespace setVariable [""tskClearVillagepv"",3];player setCurrentTask tskClearVillage; deleteVehicle LZ_Delta;";
+			class Effects
+			{
+			};
+		};
+		class Item62
+		{
+			position[]={10533.975,441.77463,2676.6511};
+			a=30;
+			b=30;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (""Man"" countType thislist > 1)";
+			expActiv="tskInsertLZ setTaskState ""SUCCEEDED"";taskHint [""Insert at LZ"", [0, 0, 1, 1], ""taskDone""];missionNamespace setVariable [""tskInsertLZpv"",4];tskClearVillage setTaskState ""ASSIGNED"";taskHint [""Clear Taliban Held Village"", [0, 1, 0, 1], ""taskCurrent""];missionNamespace setVariable [""tskClearVillagepv"",3];player setCurrentTask tskClearVillage; deleteVehicle LZ_Alpha;";
+			class Effects
+			{
+			};
+		};
+		class Item63
+		{
+			position[]={10726.233,381.88333,2293.4553};
+			a=30;
+			b=30;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (""Man"" countType thislist > 1)";
+			expActiv="tskInsertLZ setTaskState ""SUCCEEDED"";taskHint [""Insert at LZ"", [0, 0, 1, 1], ""taskDone""];missionNamespace setVariable [""tskInsertLZpv"",4];tskClearVillage setTaskState ""ASSIGNED"";taskHint [""Clear Taliban Held Village"", [0, 1, 0, 1], ""taskCurrent""];missionNamespace setVariable [""tskClearVillagepv"",3];player setCurrentTask tskClearVillage; deleteVehicle LZ_Charlie;";
+			class Effects
+			{
+			};
+		};
+		class Item64
+		{
+			position[]={8215.9863,327.75061,2493.9431};
+			rectangular=1;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expActiv="call BIS_fnc_help;";
+			class Effects
+			{
+			};
+		};
+		class Item65
+		{
+			position[]={8190.3374,349.45215,2846.0769};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="MAPCLICK TELEPORT";
+			expActiv="if (shownMap) then {openMap true}; player globalChat ""Click on map to teleport""; _null=[] spawn { onMapSingleClick ""player setPos _pos; player globalChat 'Player has been teleported'; openMap false; true; onMapSingleClick '';""; uisleep 20; _null = [] execVM ""taskCreate.sqf""};";
+			class Effects
+			{
+			};
+		};
+		class Item66
+		{
+			position[]={8241.4902,362.85352,2846.8352};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="MAPCLICK CAMERA";
+			expActiv="if (shownMap) then {openMap true}; player globalChat ""Click on map at a camera position""; _null=[] spawn { _null = [] execVM ""onMapClickCamera.sqf""};";
+			class Effects
+			{
+			};
+		};
+		class Item67
+		{
+			position[]={8241.1514,365.37527,2821.5574};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="GROUP TELEPORT";
+			expActiv="if (shownMap) then {openMap true}; player globalChat ""Click on map to teleport""; _null=[] spawn { onMapSingleClick ""{_x setPos _pos} forEach units group player; _null=[_pos,10,player] execVM 'allRoundDefense.sqf'; player globalChat 'Group has been teleported'; openMap false; true; onMapSingleClick '';""; };";
+			class Effects
+			{
+			};
+		};
+		class Item68
+		{
+			position[]={8103.79,330.32172,2846.5239};
+			a=0;
+			b=0;
+			timeoutMin=50;
+			timeoutMid=50;
+			timeoutMax=50;
+			interruptable=1;
+			age="UNKNOWN";
+			expActiv="_null=[""<t size='1.3' color='#00E0FD'>"" + ""To Start The Mission<br />Get In Your Vehicle!"" + ""</t>"",20,-1,-02,3010,5] spawn fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item69
+		{
+			position[]={8122.5874,334.62698,2847.3784};
+			a=0;
+			b=0;
+			timeoutMin=60;
+			timeoutMid=60;
+			timeoutMax=60;
+			interruptable=1;
+			age="UNKNOWN";
+			expActiv="_null=[format[""<t color='#2cb88e' size='1'>To Start The Mission %1<br />Get In Your Vehicle!</t>"",(name player)],0,0.8,4,0,0,8] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item70
+		{
+			position[]={8142.2407,338.7233,2847.8064};
+			a=0;
+			b=0;
+			timeoutMin=40;
+			timeoutMid=40;
+			timeoutMax=40;
+			interruptable=1;
+			age="UNKNOWN";
+			expActiv="_null=[""<img size='6' image='images\textures\signs\signm_usmc_airbase_co.paa'/>"",(safezoneX- 1.06)/2,-(safezoneH-0.987)/2,99999999,0,0,3054] spawn bis_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item71
+		{
+			position[]={8216.2959,344.57413,2571.7354};
+			interruptable=1;
+			age="UNKNOWN";
+			expActiv="nearestMarker = [[""hvt_1"",""hvt_2"",""hvt_3"",""hvt_4""], hvt1] call BIS_fnc_nearestPosition; hint format [""%1"",nearestMarker];";
+			class Effects
+			{
+			};
+		};
+		class Item72
+		{
+			position[]={8162.6753,342.95557,2847.5002};
+			a=0;
+			b=0;
+			timeoutMin=10;
+			timeoutMid=10;
+			timeoutMax=10;
+			interruptable=1;
+			age="UNKNOWN";
+			expActiv="_null=[""<img size='6' image='images\textures\signs\signm_usmc_airbase_co.paa'/>"",(safezoneX- 1.06)/2,-(safezoneH-0.987)/2,8,0,0,3054] spawn bis_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item73
+		{
+			position[]={8138.2705,345.6402,2700.9897};
+			a=0;
+			b=0;
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="SUPPORT MENU";
+			expActiv="if (isPlayer Bravo1_1) then {secop synchronizeObjectsAdd [Bravo1_1];[[""transport"", ""aerial_reconnaissance"", ""supply_drop"", ""tactical_airstrike"", ""artillery_barrage"", ""gunship_run""], Bravo1_1] call BIS_SOM_addSupportRequestFunc; hintSilent ""SECOP SUPPORT\nAVAILABLE"";} else { _null=[] execVM ""menu.sqf""; hint ""SUPPORT MENU\nAVAILABLE"";};";
+			class Effects
+			{
+			};
+		};
+		class Item74
+		{
+			position[]={11016.993,405.55975,2477.8967};
+			a=70;
+			b=70;
+			activationBy="WEST";
+			timeoutMin=10;
+			timeoutMid=10;
+			timeoutMax=10;
+			interruptable=1;
+			age="UNKNOWN";
+			text="Launch Extraction!";
+			expCond="this and ((taskState tskRTB) == ""ASSIGNED"") and (!(alive leader Command) or (leader Command in thisList)) and (!(alive leader Venom) or (leader Venom in thisList)) and (!(alive leader Delta1) or (leader Delta1 in thisList))";
+			expActiv="MH47E_Kilo6_5 flyInHeight 50; if (!isEngineOn MH47E_Kilo6_5) then { MH47E_Kilo6_5 engineOn true; (driver MH47E_Kilo6_5) action [""engineOn"", MH47E_Kilo6_5];};_null=[""<t color='#2cb88e' size='1'>Exfil and Return to Base!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+			synchronizations[]={26};
+		};
+		class Item75
+		{
+			position[]={8216.1533,356.173,2846.4238};
+			a=0;
+			b=0;
+			activationBy="CHARLIE";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="MAPCLICK TOGGLE";
+			expActiv="_null=[] spawn { if (TC_Check) then {TC_Check = false; publicVariable ""TC_Check""; hintSilent ""Task Click is ON""; uisleep 2; hintSilent """"; execVM ""TaskCreate.sqf"";} else {TC_Check = true; publicVariable ""TC_Check""; hintSilent ""Camera Click is ON""; uisleep 2; hintSilent """"; execVM ""onMapClickCamera.sqf"";};};";
+			class Effects
+			{
+			};
+		};
+		class Item76
+		{
+			position[]={10720.74,383.27072,2351.2896};
+			a=0;
+			b=0;
+			activationType="NOT PRESENT";
+			timeoutMin=4;
+			timeoutMid=4;
+			timeoutMax=4;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="!alive Guerilla_Cache";
+			expActiv="hintSilent parseText format [""<t color='#00FF00' size='2.0'>GUERILLA CACHE DESTROYED!</t>""]; tskDGC setTaskState ""SUCCEEDED""; taskHint [""DESTROY GUERILLA CACHE"", [0, 0, 1, 1], ""taskDone""]; missionNamespace setVariable [""tskDGCpv"",4];";
+			class Effects
+			{
+			};
+		};
+		class Item77
+		{
+			position[]={8238.2813,368.41174,2701.874};
+			a=0;
+			b=0;
+			activationBy="INDIA";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			text="SUPPORT MENU";
+			expActiv="_null=[] execVM ""menu.sqf""; hint ""SUPPORT MENU\nAVAILABLE"";";
+			class Effects
+			{
+			};
+		};
+		class Item78
+		{
+			position[]={8109.103,296.04001,2004.5615};
+			a=4;
+			b=4;
+			angle=90;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="(""Helicopter"" countType thislist  > 0) && ((getpos (thislist select 0)) select 2 < 1)";
+			expActiv="O=(thislist select 0); ID=O addAction [""Service"",""x_reload.sqf"",[],-99,false,true,""_this in _target"",""""];missionNamespace setVariable [""ActionVariable"", ID];";
+			expDesactiv="ID=missionNamespace getVariable ""ActionVariable"";O removeAction ID";
+			class Effects
+			{
+			};
+		};
+		class Item79
+		{
+			position[]={8244.3604,359.85083,2893.7925};
+			a=0;
+			b=0;
+			timeoutMin=2;
+			timeoutMid=2;
+			timeoutMax=2;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="alive player";
+			expActiv="_null=[""<t color='#2cb88e' size='.88'>PREPARE TO LOAD!</t>"",0,.01,5,1] spawn BIS_fnc_dynamicText;";
+			expDesactiv="showCommandingMenu ""RscRadio"";";
+			class Effects
+			{
+			};
+		};
+		class Item80
+		{
+			position[]={8241.8193,356.83209,2919.4763};
+			a=0;
+			b=0;
+			timeoutMin=5;
+			timeoutMid=5;
+			timeoutMax=5;
+			interruptable=1;
+			age="UNKNOWN";
+			expActiv="hintSilent parseText format [""<t color='#00FF00' size='1.0'>Assigned Vehicle Role: %1</t>"", assignedVehicleRole player];";
+			class Effects
+			{
+			};
+		};
+		class Item81
+		{
+			position[]={11013.957,405.2767,2477.9285};
+			a=70;
+			b=70;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this and (""Man"" countType thislist > 8) and ((taskState tskClearVillage) == ""SUCCEEDED"") and (!(alive leader Command) or (leader Command in thisList)) and (!(alive leader Venom) or (leader Venom in thisList)) and (!(alive leader Delta1) or (leader Delta1 in thisList))";
+			expActiv="tskRTB setTaskState ""ASSIGNED"";taskHint [""Return To Base"", [0, 1, 0, 1], ""taskCurrent""];missionNamespace setVariable [""tskRTBpv"",3];   OpforElim=true;publicVariable ""OpforElim"";";
+			class Effects
+			{
+			};
+		};
+		class Item82
+		{
+			position[]={8168.1768,296.13214,2081.5032};
+			a=3;
+			b=3;
+			angle=60;
+			rectangular=1;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="player in thislist";
+			expActiv="call BIS_fnc_help; hintSilent ""'BIS_fnc_help' called"";";
+			class Effects
+			{
+			};
+		};
+		class Item83
+		{
+			position[]={8238.9854,296.04001,2077.2263};
+			a=3;
+			b=6;
+			angle=149.5;
+			rectangular=1;
+			activationBy="ANY";
+			repeating=1;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="player in thislist";
+			expActiv="_null=[] execVM ""taskCheck.sqf""; hintSilent ""'Task Check' run"";";
+			class Effects
+			{
+			};
+		};
+		class Item84
+		{
+			position[]={10134.896,347.03107,2340.4456};
+			a=20;
+			b=20;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this AND leader Alpha1 in thisList";
+			expActiv="_null=[""<t color='#2cb88e' size='1'>Alpha1 at Rendezvous Point!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item85
+		{
+			position[]={10135.95,347.02039,2340.5569};
+			a=20;
+			b=20;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this AND leader Bravo1 in thisList";
+			expActiv="_null=[""<t color='#2cb88e' size='1'>Bravo1 at Rendezvous Point!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item86
+		{
+			position[]={10137.173,346.99493,2340.5569};
+			a=20;
+			b=20;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this AND leader Charlie1 in thisList";
+			expActiv="_null=[""<t color='#2cb88e' size='1'>Charlie1 at Rendezvous Point!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item87
+		{
+			position[]={10138.396,346.99799,2340.6118};
+			a=20;
+			b=20;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this AND leader Delta1 in thisList";
+			expActiv="_null=[""<t color='#2cb88e' size='1'>Delta1 at Rendezvous Point!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item88
+		{
+			position[]={11011.148,404.92059,2472.427};
+			a=20;
+			b=20;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this AND (leader Delta1) in thisList";
+			expActiv="_null=[""<t color='#2cb88e' size='1'>Delta1 at Exfil Point!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item89
+		{
+			position[]={11012.405,405.05222,2472.5049};
+			a=20;
+			b=20;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this AND (leader Command) in thisList";
+			expActiv="_null=[""<t color='#2cb88e' size='1'>Command1 at Exfil Point!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item90
+		{
+			position[]={11013.72,405.17517,2472.5049};
+			a=20;
+			b=20;
+			activationBy="WEST";
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="this AND (leader Venom) in thisList";
+			expActiv="_null=[""<t color='#2cb88e' size='1'>Venom1 at Exfil Point!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item91
+		{
+			position[]={11016.414,405.42667,2472.6294};
+			a=20;
+			b=20;
+			interruptable=1;
+			age="UNKNOWN";
+			expCond="Delta1 in thisList";
+			expActiv="_null=[""<t color='#2cb88e' size='1'>Delta1 at Exfil Point!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;";
+			class Effects
+			{
+			};
+		};
+		class Item92
+		{
+			position[]={8215.6211,350.02765,2944.2192};
+			a=0;
+			b=0;
+			rectangular=1;
+			activationBy="ALPHA";
+			interruptable=1;
+			age="UNKNOWN";
+			text="VenomTailRotorDamage";
+			name="radioTrigger1";
+			expCond="this and (taskState tskInsertLZ) == ""CREATED""";
+			expActiv="axident={waitUntil {(venom1 distance LZ_Xray) < 400}; venom1 setHit [""mala vrtule"", 1];_flr = ""flare"" camCreate (position venom1);_null=[""<t color='#2cb88e' size='1'>Razor's helicopter has been damaged!</t>"",-1,-1,10,1,-1,789] spawn BIS_fnc_dynamicText;};_null=[]spawn axident;hintSilent parseText format [""<br/><t color='#00FF00' size='1.0'>Razor in for rough landing!</t>""];_null=[] execVM ""jointOperation.sqf"";";
+			class Effects
+			{
+			};
+		};
+	};
+};
+class Intro
+{
+	addOns[]=
+	{
+		"takistan"
+	};
+	addOnsAuto[]=
+	{
+		"takistan"
+	};
+	randomSeed=9230323;
+	class Intel
+	{
+		startWeather=0.40000001;
+		forecastWeather=0.40000001;
+		year=2009;
+		day=28;
+		hour=16;
+		minute=20;
+	};
+};
+class OutroWin
+{
+	addOns[]=
+	{
+		"takistan"
+	};
+	addOnsAuto[]=
+	{
+		"takistan"
+	};
+	randomSeed=15826424;
+	class Intel
+	{
+		startWeather=0.40000001;
+		forecastWeather=0.40000001;
+		year=2009;
+		day=28;
+		hour=16;
+		minute=20;
+	};
+};
+class OutroLoose
+{
+	addOns[]=
+	{
+		"takistan"
+	};
+	addOnsAuto[]=
+	{
+		"takistan"
+	};
+	randomSeed=9044742;
+	class Intel
+	{
+		startWeather=0.40000001;
+		forecastWeather=0.40000001;
+		year=2009;
+		day=28;
+		hour=16;
+		minute=20;
+	};
+};
