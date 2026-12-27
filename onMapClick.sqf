@@ -12,8 +12,6 @@ if (getMarkerColor "Marker" == "ColorBlue") then {deleteMarker "Marker"};
 
 ShowCinemaborder false;
 
-enableRadio false;
-
 onMapSingleClick "onMapSingleClick ''; mappos = _pos; location = true";		
 waitUntil {sleep 1; (!visiblemap OR location OR !alive player)};
 	if (!location OR !alive player) exitWith {

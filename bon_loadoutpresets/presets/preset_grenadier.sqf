@@ -9,7 +9,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["30Rnd_556x45_Stanag",7],["HandGrenade_West",1],["SmokeShell",2],["1Rnd_HE_M203",4],["1Rnd_SmokeRed_M203",2],["1Rnd_Smoke_M203",1],["1Rnd_SmokeGreen_M203",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
-_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1]];
+_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset1 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -22,7 +22,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["30Rnd_556x45_Stanag",7],["HandGrenade_West",1],["SmokeShell",2],["1Rnd_HE_M203",4],["1Rnd_SmokeRed_M203",2],["1Rnd_Smoke_M203",1],["1Rnd_SmokeGreen_M203",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
-_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1]];
+_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset2 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -34,7 +34,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["30Rnd_556x45_Stanag",7],["HandGrenade_West",1],["SmokeShell",2],["1Rnd_HE_M203",4],["1Rnd_SmokeRed_M203",2],["1Rnd_Smoke_M203",1],["1Rnd_SmokeGreen_M203",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
-_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1]];
+_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset3 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -46,7 +46,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["30Rnd_556x45_Stanag",7],["HandGrenade_West",1],["SmokeShell",2],["1Rnd_HE_M203",4],["1Rnd_SmokeRed_M203",2],["1Rnd_Smoke_M203",1],["1Rnd_SmokeGreen_M203",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
-_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1]];
+_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset4 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -58,7 +58,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["30Rnd_556x45_Stanag",7],["HandGrenade_West",1],["SmokeShell",2],["1Rnd_HE_M203",4],["1Rnd_SmokeRed_M203",2],["1Rnd_Smoke_M203",1],["1Rnd_SmokeGreen_M203",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
-_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1]];
+_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset5 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -70,7 +70,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["20Rnd_762x51_B_SCAR",7],["HandGrenade_West",1],["SmokeShell",2],["1Rnd_HE_M203",4],["1Rnd_SmokeRed_M203",2],["1Rnd_Smoke_M203",1],["1Rnd_SmokeGreen_M203",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
-_ruckmags = [["20Rnd_762x51_B_SCAR",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1]];
+_ruckmags = [["20Rnd_762x51_B_SCAR",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset6 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -83,7 +83,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["30Rnd_545x39_AK",7],["SmokeShell",2],["SmokeShellGreen",1],["SmokeShellRed",1],["1Rnd_HE_GP25",8],["HandGrenade_East",1]];
-_ruckmags = [["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_GP25",4],["1Rnd_SMOKE_GP25",2],["FlareYellow_GP25",1],["30Rnd_545x39_AK",4]];
+_ruckmags = [["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_GP25",4],["1Rnd_SMOKE_GP25",2],["FlareYellow_GP25",1],["30Rnd_545x39_AK",4],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset7 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -98,8 +98,8 @@ _items_sidearm =
 
 _magazines = [["HandGrenade_West",1],["IR_Strobe_Target",1],["SmokeShellGreen",1],["SmokeShellRed",1],["30Rnd_556x45_G36",8],["1Rnd_HE_M203",4],["30Rnd_9x19_UZI",4]]; 
 
-_ruckweps = []; 
-_ruckmags = [["30Rnd_556x45_G36",4],["HandGrenade_West",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
+_ruckweaps = []; 
+_ruckmags = [["30Rnd_556x45_G36",4],["HandGrenade_West",1],["SmokeShellGreen",1],["SmokeShellRed",1],["HandGrenade_West",1]];
 _preset8 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
 
@@ -119,7 +119,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["30Rnd_556x45_Stanag",7],["HandGrenade_West",1],["SmokeShell",2],["1Rnd_HE_M203",4],["1Rnd_SmokeRed_M203",2],["1Rnd_Smoke_M203",1],["1Rnd_SmokeGreen_M203",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
-_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1]];
+_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset_baf_1 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -131,7 +131,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["30Rnd_556x45_Stanag",7],["HandGrenade_West",1],["SmokeShell",2],["1Rnd_HE_M203",4],["1Rnd_SmokeRed_M203",2],["1Rnd_Smoke_M203",1],["1Rnd_SmokeGreen_M203",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
-_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1]];
+_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset_baf_2 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -143,7 +143,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["30Rnd_556x45_Stanag",7],["HandGrenade_West",1],["SmokeShell",2],["1Rnd_HE_M203",4],["1Rnd_SmokeRed_M203",2],["1Rnd_Smoke_M203",1],["1Rnd_SmokeGreen_M203",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
-_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1]];
+_ruckmags = [["30Rnd_556x45_Stanag",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset_baf_3 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -162,7 +162,7 @@ _secondaryweapon = "CZ_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
 _magazines = [["30Rnd_556x45_G36",7],["HandGrenade_West",1],["SmokeShell",2],["1Rnd_HE_M203",4],["1Rnd_SmokeRed_M203",2],["1Rnd_Smoke_M203",1],["1Rnd_SmokeGreen_M203",1],["SmokeShellGreen",1],["SmokeShellRed",1]];
-_ruckmags = [["30Rnd_556x45_G36",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1]];
+_ruckmags = [["30Rnd_556x45_G36",4],["PipeBomb",1],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",2],["FlareYellow_M203",1],["HandGrenade_West",1]];
 _ruckweaps = [];
 _preset_pmc_1 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 

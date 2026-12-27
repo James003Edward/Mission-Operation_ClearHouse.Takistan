@@ -3,7 +3,7 @@
 _null=[] spawn { 
 
 	waitUntil { (Alpha_loaded and Bravo_loaded and Charlie_loaded and Delta_loaded and LaunchOperation) || ((vehicle player != player) and LaunchOperation) };
-	taskHint ["Insert at LZ", [0, 1, 0, 1], "taskCurrent"];
+	taskHint ["Insert at LZ", [0, 250, 0, 1], "taskCurrent"];
 	tskInsertLZ setTaskState "ASSIGNED";
 	missionNamespace setVariable ["tskInsertLZpv",3];
 	player setCurrentTask tskInsertLZ;

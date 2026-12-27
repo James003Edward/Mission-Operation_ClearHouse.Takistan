@@ -12,11 +12,12 @@ MaxScore=15000;
 respawn="BASE";
 respawnDelay=10;
 respawnDialog=1;
+showRadio=1;
 showCompass=1;
 showMap=1;
 showWatch=1;
-ShowGPS=1;
-showNotePad=1;
+showGPS=1;
+showPad=1;
 briefing=1;
 debriefing=1;
 aiKills=1;
@@ -184,112 +185,37 @@ class Params
 	  	default=1;
 	};
 };
+class CfgMusic
+{
+	tracks[] = {Win, Lose};
+
+	class Win
+	{
+		name = "Win"; // Name for mission editor
+		sound[] = {\music\realitymod.com-mec_win.ogg, db - 0, 1.0};
+		titles[] = {0, ""};
+	};
+	class Lose
+	{
+		name = "Lose"; // Name for mission editor
+		sound[] = {\music\realitymod.com-mec_lose.ogg, db - 0, 1.0};
+		titles[] = {0, ""};
+	};
+};
 class CfgSounds
 {
-	sounds[] = {Trophy,Gunshot,Sirena,ThunderStruck,HellsBells};
-class Trophy
+	sounds[] = {Trophy,Gunshot};
+	class Trophy
 	{
 		name = "Trophy"; 
 		sound[] = {"\Sounds\Trophy.ogg", 1, 1};
 		titles[] = { };
 	};	
-class Gunshot
+	class Gunshot
 	{
 		name = "Gunshot"; 
 		sound[] = {"\Sounds\Gunshot.ogg", 1, 1};
 		titles[] = { };
-	};
-class Sirena
-	{
-		name = "Sirena";
-		sound[] = {"\Sounds\Sirena.ogg",db+1, 1};
-		titles[] = {1, ""};
-	};
-class ThunderStruck
-	{
-		name = "ThunderStruck";
-		sound[] = {"\Sounds\ThunderStruck.ogg",db+10, 1};
-		titles[] = {1, ""};
-	};
-class HellsBells
-	{
-		name = "HellsBells";
-		sound[] = {"\Sounds\HellsBells.ogg",db+10, 1};
-		titles[] = {1, ""};
-	};
-};
-class CfgMusic
-{
-	tracks[] = {FortunateSon,FortunateSon2,BornOnTheBayou,GoodGollyMissMolly,KeepOnChooglin,RunThroughTheJungle,AM92Intro,DownTheNile,DidYouEverHavetoMakeupYourMind,DirtyCity,TheMagdaleneLaundries,UpontheRoof,Thunderstruck,HellsBells};
-class FortunateSon
-	{
-		name = "FortunateSon"; 
-		sound[] = {"\music\FortunateSon.ogg", db+10, 0.99, 900};
-	};
-class FortunateSon2
-	{
-		name = "FortunateSon2"; 
-		sound[] = {"\music\FortunateSon2.ogg", db+1, 1.0};
-	};
-class BornOnTheBayou
-	{
-		name = "BornOnTheBayou"; 
-		sound[] = {"\music\BornOnTheBayou.ogg", db+1, 1.0};
-	};
-class GoodGollyMissMolly
-	{
-		name = "GoodGollyMissMolly"; 
-		sound[] = {"\music\GoodGollyMissMolly.ogg", db+10, 1.0};
-	};
-class KeepOnChooglin
-	{
-		name = "KeepOnChooglin"; 
-		sound[] = {"\music\KeepOnChooglin.ogg", db+1, 1.0};
-	};
-class RunThroughTheJungle
-	{
-		name = "RunThroughTheJungle"; 
-		sound[] = {"\music\RunThroughTheJungle.ogg", db+1, 1.0};
-	};	
-class AM92Intro
-	{
-		name = "AM92Intro";
-		sound[] = {"\music\AM92Intro.ogg", db+0, 1.0};
-	};
-class DownTheNile
-	{
-		name = "DownTheNile";
-		sound[] = {"\music\DownTheNile.ogg", db+0, 1.0};
-	};
-class DidYouEverHavetoMakeupYourMind
-	{
-		name = "DidYouEverHavetoMakeupYourMind";
-		sound[] = {"\music\DidYouEverHavetoMakeupYourMind.ogg", db+0, 1.0};
-	};
-class DirtyCity
-	{
-		name = "DirtyCity";
-		sound[] = {"\music\DirtyCity.ogg", db+0, 1.0};
-	};
-class TheMagdaleneLaundries
-	{
-		name = "TheMagdaleneLaundries";
-		sound[] = {"\music\TheMagdaleneLaundries.ogg", db+0, 1.0};
-	};
-class UpontheRoof
-	{
-		name = "UpontheRoof";
-		sound[] = {"\music\UpontheRoof.ogg", db+0, 1.0};
-	};
-class Thunderstruck
-	{
-		name = "Thunderstruck"; 
-		sound[] = {"\music\Thunderstruck.ogg", db+10, 1.0};
-	};
-class HellsBells
-	{
-		name = "HellsBells"; 
-		sound[] = {"\music\HellsBells.ogg", db+10, 1.0};
 	};
 };
 class CfgIdentities

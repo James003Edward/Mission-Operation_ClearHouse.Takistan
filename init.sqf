@@ -34,9 +34,15 @@ RydFAW_ShellView = true;
 
 [] execVM "FAW\faw.sqf";
 
+[] execVM "a2_music.sqf";
+
 [] execvm "House_Lights\tpw_houselights108.sqf";
 
 [] execVM "bon_loadoutpresets\bon_init_loadoutpresets.sqf";
+
+[] execVM "radioTriggers.sqf";
+
+[] execVM "menu.sqf";
 
 onTeamSwitch { [_from, _to] execVM "OnTeamSwitch.sqf" };
 
@@ -68,6 +74,8 @@ onGroupIconClick  {
     if (_RMB == 1) then { (vehicle ((units _group) select 0)) cameraEffect ["FixedWithZoom","FRONT TOP"];if (daytime >= 19 || daytime <= 5) then {showCinemaBorder false;camUseNVG true} else {showCinemaBorder true;camUseNVG false}; };
     titleText [format ["GROUP: %1\nLEADER GROUP: %2",_group,leader _group],"PLAIN DOWN"];
 };
+
+{if ( !(_x hasWeapon "itemRadio" ) ) then  { _x removeweapon "itemRadio" }} forEach (if ismultiplayer then {playableunits} else {switchableunits});
 
 {if (!isPlayer _x) then {_x addEventHandler["Fired",{if(_this select 2=="HandGrenadeMuzzle")then{deleteVehicle(_this select 6);};}];}} forEach units player;
 

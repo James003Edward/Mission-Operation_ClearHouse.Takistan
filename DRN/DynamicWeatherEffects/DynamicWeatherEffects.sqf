@@ -99,7 +99,13 @@ _maxRainIntervalTimeMin = (_maxWeatherChangeTimeMin + _maxTimeBetweenWeatherChan
 // immedeate new rain interval. (Suggested value: false).
 _forceRainToStopAfterOneRainInterval = false;
 
-
+ //["DynamicWeatherEffects v2.00 by Engima", "PLAIN DOWN"];
+[] spawn {
+sleep 25;
+hintsilent "DynamicWeatherEffects v2.00 by Engima";
+sleep 5;
+hintsilent "";
+};
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////
 // Don't touch anything beneath this line
 
@@ -172,14 +178,41 @@ drn_fnc_DynamicWeather_SetWeatherLocal = {
 };
 
 if (!isServer) then {
+    drn_fnc_DynamicWeather_RequestServerSync = {
+        drn_AskServerDynamicWeatherEventArgs = [true];
+        publicVariable "drn_AskServerDynamicWeatherEventArgs";
+    };
+
+    drn_fnc_DynamicWeather_RegisterRespawnSync = {
+        private ["_unit", "_handler"];
+        _unit = _this select 0;
+        if (isNil "_unit" || isNull _unit) exitWith {};
+
+        _handler = _unit getVariable "drn_DynamicWeather_RespawnEH";
+        if (isNil "_handler") then {
+            _handler = _unit addEventHandler ["Respawn", {
+                private ["_new", "_old", "_handler"];
+                _new = _this select 0;
+                _old = _this select 1;
+                _handler = _old getVariable "drn_DynamicWeather_RespawnEH";
+                if (!isNil "_handler") then {
+                    _new setVariable ["drn_DynamicWeather_RespawnEH", _handler];
+                };
+                [] call drn_fnc_DynamicWeather_RequestServerSync;
+            }];
+            _unit setVariable ["drn_DynamicWeather_RespawnEH", _handler];
+        };
+    };
+
     "drn_DynamicWeatherEventArgs" addPublicVariableEventHandler {
         drn_DynamicWeatherEventArgs call drn_fnc_DynamicWeather_SetWeatherLocal;
     };
 
     waitUntil {!isNil "drn_var_DynamicWeather_ServerInitialized"};
-    
-    drn_AskServerDynamicWeatherEventArgs = [true];
-    publicVariable "drn_AskServerDynamicWeatherEventArgs";
+
+    waitUntil {!isNull player};
+    [player] call drn_fnc_DynamicWeather_RegisterRespawnSync;
+    [] call drn_fnc_DynamicWeather_RequestServerSync;
 };
 
 if (isServer) then {

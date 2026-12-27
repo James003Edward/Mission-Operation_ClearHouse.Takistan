@@ -10,6 +10,7 @@ _classnames = [		// each element presents one class, ["<classname>",<limitation>
 	["Anti-Tank MAAWS",-1],
 	["Anti-Tank RPG7",-1],
 	["Anti-Tank Javelin",-1],
+	["Anti-Tank Metis",-1],
 	["Sniper",-1]
 ];
 

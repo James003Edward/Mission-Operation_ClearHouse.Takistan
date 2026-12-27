@@ -11,9 +11,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_G36",6],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_556x45_G36",6],["HandGrenade_West",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_West",2],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 
@@ -30,9 +30,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_Stanag",6],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",4],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_556x45_Stanag",6],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",4],["HandGrenade_West",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_West",2],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 
@@ -49,9 +49,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_Stanag",6],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_556x45_Stanag",6],["HandGrenade_West",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_West",2],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 
@@ -70,9 +70,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_StanagSD",6],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_556x45_StanagSD",6],["HandGrenade_West",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_West",2],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 
@@ -88,9 +88,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_StanagSD",6],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_556x45_StanagSD",6],["HandGrenade_West",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_West",2],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 
@@ -107,9 +107,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_StanagSD",6],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_556x45_StanagSD",6],["HandGrenade_West",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_West",2],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 
@@ -127,9 +127,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_Stanag",6],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_556x45_Stanag",6],["HandGrenade_West",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_West",2],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 
@@ -146,9 +146,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["20Rnd_762x51_B_SCAR",6],["MAAWS_HEAT",2]];
+_magazines = [["20Rnd_762x51_B_SCAR",6],["HandGrenade_West",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_West",2],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 
@@ -161,15 +161,15 @@ _presetname = "Mk17 CCO SD";
 
 _primaryweapon = "SCAR_H_CQC_CCO_SD";
 
-_secondaryweapon = "CZ_Backpack_EP1";
+_secondaryweapon = "MAAWS"; //"CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["20Rnd_762x51_SB_SCAR",6],["MAAWS_HEAT",2]];
+_magazines = [["20Rnd_762x51_SB_SCAR",6],["HandGrenade_West",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = []; //[["MAAWS_HEAT",1],["HandGrenade_West",2],["IR_Strobe_Marker",1]];
 
-_ruckweaps = [["MAAWS",1]];
+_ruckweaps = []; //[["MAAWS",1]];
 
 _preset9 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
@@ -184,9 +184,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_545x39_AK",6],["1Rnd_HE_GP25",6],["FlareRed_GP25",2],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_545x39_AK",6],["1Rnd_HE_GP25",6],["FlareRed_GP25",2],["HandGrenade_East",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_East",2],["IR_Strobe_Marker",1]];
 _ruckweaps = [["MAAWS",1]];
 
 _preset10 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
@@ -203,9 +203,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_545x39_AK",6],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_545x39_AK",6],["HandGrenade_East",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_East",1],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 
@@ -222,9 +222,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_545x39_AK",6],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_545x39_AK",6],["HandGrenade_East",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_East",1],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 
@@ -241,9 +241,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_545x39_AK",6],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_545x39_AK",6],["HandGrenade_East",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_East",1],["IR_Strobe_Marker",1]];
 _ruckweaps = [["MAAWS",1]];
 
 _preset13 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
@@ -257,9 +257,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_545x39_AK",6],["MAAWS_HEAT",2]];
+_magazines = [["30Rnd_545x39_AK",6],["HandGrenade_East",1],["MAAWS_HEAT",2]];
 
-_ruckmags = [["MAAWS_HEAT",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["MAAWS_HEAT",1],["HandGrenade_East",1],["IR_Strobe_Marker",1]];
 
 _ruckweaps = [["MAAWS",1]];
 

@@ -13,7 +13,6 @@ openMap true;
 
 onmapsingleclick {
 
-	enableRadio false;
 	_targets = nearestObjects[_pos,["LandVehicle","Man","Static"],1000]; 
 	target = _targets select 0; 
 

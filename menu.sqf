@@ -55,34 +55,6 @@ NightWeaponSupport_Menu =
 	["SAVE LOADOUT",[10],"",-5,[["expression","_null=[player] execvm 'WeaponRespawn.sqf'"]],"1","1"]
 ];	
 
-MusicSupport_Menu = 
-[
-	["Music Support",False],
-	["Born On The Bayou",[2],"",-5,[["expression","_null=[] execvm 'Music\BornOnTheBayou.sqf'"]],"1","1"],
-	["Fortunate Son",[3],"",-5,[["expression","_null=[] execvm 'Music\FortunateSon.sqf'"]],"1","1"],
-	["Fortunate Son 2",[4],"",-5,[["expression","_null=[] execvm 'Music\FortunateSon2.sqf'"]],"1","1"],
-	["Good Golly Miss Molly",[5],"",-5,[["expression","_null=[] execvm 'Music\GoodGollyMissMolly.sqf'"]],"1","1"],
-	["Keep On Chooglin",[6],"",-5,[["expression","_null=[] execvm 'Music\KeepOnChooglin.sqf'"]],"1","1"],
-	["Run Through The Jungle",[7],"",-5,[["expression","_null=[] execvm 'Music\RunThroughTheJungle.sqf'"]],"1","1"],
-	["Did You Ever Have To Make Up Your Mind",[8],"",-5,[["expression","_null=[] execvm 'Music\DidYouEverHaveToMakeUpYourMind.sqf'"]],"1","1"],
-	["Up On The Roof",[9],"",-5,[["expression","_null=[] execvm 'Music\UpOnTheRoof.sqf'"]],"1","1"],
-	["The Magdalene Laundries",[10],"",-5,[["expression","_null=[] execvm 'Music\TheMagdaleneLaundries.sqf'"]],"1","1"]
-];
-
-MusicSupport_Menu2 =
-[
-	["Music Support",False],
-	["AM92Intro",[2],"",-5,[["expression","_null=[] execvm 'Music\AM92Intro.sqf'"]],"1","1"],
-	["DirtyCity",[3],"",-5,[["expression","_null=[] execvm 'Music\DirtyCity.sqf'"]],"1","1"],
-	["Fortunate Son 2",[4],"",-5,[["expression","_null=[] execvm 'Music\FortunateSon2.sqf'"]],"1","1"],
-	["Good Golly Miss Molly",[5],"",-5,[["expression","_null=[] execvm 'Music\GoodGollyMissMolly.sqf'"]],"1","1"],
-	["Keep On Chooglin",[6],"",-5,[["expression","_null=[] execvm 'Music\KeepOnChooglin.sqf'"]],"1","1"],
-	["Run Through The Jungle",[7],"",-5,[["expression","_null=[] execvm 'Music\RunThroughTheJungle.sqf'"]],"1","1"],
-	["Did You Ever Have To Make Up Your Mind",[8],"",-5,[["expression","_null=[] execvm 'Music\DidYouEverHaveToMakeUpYourMind.sqf'"]],"1","1"],
-	["Up On The Roof",[9],"",-5,[["expression","_null=[] execvm 'Music\UpOnTheRoof.sqf'"]],"1","1"],
-	["The Magdalene Laundries",[10],"",-5,[["expression","_null=[] execvm 'Music\TheMagdaleneLaundries.sqf'"]],"1","1"]
-];	
-
 AirSupport_Menu = 
 [
 	["Air Support",False],
@@ -133,11 +105,9 @@ Main_Menu =
 	["Player Support Options 2",[3],"#USER:PlayerSupport_Menu2",-5,[["expression",""]],"1","1"],
 	["Day Weapon Support Options",[4],"#USER:DayWeaponSupport_Menu",-5,[["expression",""]],"1","1"],
 	["Night Weapon Support Options",[5],"#USER:NightWeaponSupport_Menu",-5,[["expression",""]],"1","1"],
-	["Music Support Options",[6],"#USER:MusicSupport_Menu",-5,[["expression",""]],"1","1"],
-	["Music Support Options 2",[7],"#USER:MusicSupport_Menu2",-5,[["expression",""]],"1","1"],
-	["Air Support Options",[8],"#USER:AirSupport_Menu",-5,[["expression",""]],"1","1"],
-	["Air Support Options 2",[9],"#USER:AirSupport_Menu2",-5,[["expression",""]],"1","1"],	
-	["Ground Support Options",[10],"#USER:GroundSupport_Menu",-5,[["expression",""]],"1","1"]
+	["Air Support Options",[6],"#USER:AirSupport_Menu",-5,[["expression",""]],"1","1"],
+	["Air Support Options 2",[7],"#USER:AirSupport_Menu2",-5,[["expression",""]],"1","1"],	
+	["Ground Support Options",[8],"#USER:GroundSupport_Menu",-5,[["expression",""]],"1","1"]
 ];
 
 BIS_MENU_GroupCommunication = 

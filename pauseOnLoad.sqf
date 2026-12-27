@@ -2,7 +2,7 @@
 
 //player say3d "HellsBells";
 
-playSound "HellsBells";
+//playSound "HellsBells";
 
 if (((lifeState player == "UNCONSCIOUS") || (lifeState player == "ALIVE")) and (damage player > .3)) then 
     {

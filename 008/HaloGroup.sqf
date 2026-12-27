@@ -33,12 +33,12 @@ MOVE_TASK = {
 	_task
 	];
 	A_MOVE_TASK setTaskState "CREATED";
-	taskHint ["LZ4", [1, 1, .5, 1], "taskNew"];
+	taskHint ["LZ4", [0, 250, 0, 1], "taskNew"];
 	//[objNull, objNull, A_MOVE_TASK, "CREATED"] execVM "CA\Modules\MP\data\scriptCommands\taskHint.sqf";
 	uisleep 4;
 
 	A_MOVE_TASK setTaskState "ASSIGNED";
-	taskHint ["LZ4", [0, 1, 0, 1], "taskCurrent"];
+	taskHint ["LZ4", [0, 250, 0, 1], "taskCurrent"];
 	//[objNull, objNull, A_MOVE_TASK, "ASSIGNED"] execVM "CA\Modules\MP\data\scriptCommands\taskHint.sqf";
 	player setCurrentTask A_MOVE_TASK;
 	uisleep 10; 

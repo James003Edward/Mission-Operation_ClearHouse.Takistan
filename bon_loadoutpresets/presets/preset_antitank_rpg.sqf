@@ -13,9 +13,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_G36",7],["IR_Strobe_Marker",1],["PG7VL",2]];
+_magazines = [["30Rnd_556x45_G36",7],["IR_Strobe_Marker",1],["HandGrenade_West",1],["PG7VL",2]];
 
-_ruckmags = [["PG7VL",2]];
+_ruckmags = [["PG7VL",2],["HandGrenade_West",1]];
 
 _ruckweaps = [["RPG7V",1]];
 
@@ -32,9 +32,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_Stanag",7],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",4],["PG7VL",2]];
+_magazines = [["30Rnd_556x45_Stanag",7],["IR_Strobe_Marker",1],["1Rnd_HE_M203",4],["1Rnd_Smoke_M203",4],["HandGrenade_West",1],["PG7VL",2]];
 
-_ruckmags = [["PG7VL",2]];
+_ruckmags = [["PG7VL",2],["HandGrenade_West",1]];
 
 _ruckweaps = [["RPG7V",1]];
 
@@ -52,9 +52,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_Stanag",7],["IR_Strobe_Marker",1],["PG7VL",2]];
+_magazines = [["30Rnd_556x45_Stanag",7],["IR_Strobe_Marker",1],["HandGrenade_West",1],["PG7VL",2]];
 
-_ruckmags = [["PG7VL",2]];
+_ruckmags = [["PG7VL",2],["HandGrenade_West",1]];
 
 _ruckweaps = [["RPG7V",1]];
 
@@ -73,9 +73,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_StanagSD",7],["IR_Strobe_Marker",1],["PG7VL",2]];
+_magazines = [["30Rnd_556x45_StanagSD",7],["IR_Strobe_Marker",1],["HandGrenade_West",1],["PG7VL",2]];
 
-_ruckmags = [["PG7VL",2]];
+_ruckmags = [["PG7VL",2],["HandGrenade_West",1]];
 
 _ruckweaps = [["RPG7V",1]];
 
@@ -91,9 +91,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_StanagSD",7],["IR_Strobe_Marker",1],["PG7VL",2]];
+_magazines = [["30Rnd_556x45_StanagSD",7],["IR_Strobe_Marker",1],["HandGrenade_West",1],["PG7VL",2]];
 
-_ruckmags = [["PG7VL",2]];
+_ruckmags = [["PG7VL",2],["HandGrenade_West",1]];
 
 _ruckweaps = [["RPG7V",1]];
 
@@ -110,9 +110,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_StanagSD",7],["IR_Strobe_Marker",1],["PG7VL",2]];
+_magazines = [["30Rnd_556x45_StanagSD",7],["IR_Strobe_Marker",1],["HandGrenade_West",1],["PG7VL",2]];
 
-_ruckmags = [["PG7VL",2]];
+_ruckmags = [["PG7VL",2],["HandGrenade_West",1]];
 
 _ruckweaps = [["RPG7V",1]];
 
@@ -130,9 +130,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_556x45_Stanag",7],["IR_Strobe_Marker",1],["PG7VL",2]];
+_magazines = [["30Rnd_556x45_Stanag",7],["IR_Strobe_Marker",1],["HandGrenade_West",1],["PG7VL",2]];
 
-_ruckmags = [["PG7VL",2]];
+_ruckmags = [["PG7VL",2],["HandGrenade_West",1]];
 
 _ruckweaps = [["RPG7V",1]];
 
@@ -149,9 +149,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["20Rnd_762x51_B_SCAR",7],["IR_Strobe_Marker",1],["PG7VL",2]];
+_magazines = [["20Rnd_762x51_B_SCAR",7],["IR_Strobe_Marker",1],["HandGrenade_West",1],["PG7VL",2]];
 
-_ruckmags = [["PG7VL",2]];
+_ruckmags = [["PG7VL",2],["HandGrenade_West",1]];
 
 _ruckweaps = [["RPG7V",1]];
 
@@ -168,9 +168,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["20Rnd_762x51_SB_SCAR",7],["IR_Strobe_Marker",1],["PG7VL",2]];
+_magazines = [["20Rnd_762x51_SB_SCAR",7],["IR_Strobe_Marker",1],["HandGrenade_East",1],["PG7VL",2]];
 
-_ruckmags = [["PG7VL",2]];
+_ruckmags = [["PG7VL",2],["HandGrenade_East",1]];
 
 _ruckweaps = [["RPG7V",1]];
 
@@ -186,9 +186,9 @@ _secondaryweapon = "CZ_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["30Rnd_545x39_AK",6],["1Rnd_HE_GP25",6],["FlareRed_GP25",2],["PG7VL",2]];
+_magazines = [["30Rnd_545x39_AK",6],["1Rnd_HE_GP25",6],["FlareRed_GP25",2],["HandGrenade_East",1],["PG7VL",2]];
 
-_ruckmags = [["PG7VL",2]];
+_ruckmags = [["PG7VL",2],["HandGrenade_East",1]];
 
 _ruckweaps = [["RPG7V",1]];
 

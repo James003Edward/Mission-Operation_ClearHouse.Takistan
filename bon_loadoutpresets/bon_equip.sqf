@@ -1,13 +1,17 @@
 // by Bon_Inf*
 
-if(not local player || isNil "_this") exitWith{};
+if(isNil "_this" || typeName _this != "ARRAY" || count _this < 2) exitWith{};
 
 _unit = _this select 0;
 _preset = _this select 1;
+if(isNull _unit) exitWith{};
+if(not local _unit) exitWith{};
+
 if(typename _preset == "STRING") then{
 	WaitUntil{not isNil "presets"};
 	_preset = call compile _preset;
 };
+if(typeName _preset != "ARRAY" || count _preset < 8) exitWith{};
 _loadoutclass = _preset select 1;
 _primaryweapon = _preset select 2;
 _secondaryweapon = _preset select 3;
@@ -18,19 +22,24 @@ _ruckweaps = _preset select 7;
 
 
 _classremaining = missionNamespace getVariable format["%1",_loadoutclass];
+if(isNil "_classremaining") then {
+	_classremaining = -1;
+};
 
 if(_loadoutclass != "" && _classremaining == 0) exitWith{hint "Team limits already reached for this equipment class"};
 
 closeDialog 0;
 _process = "";
 for "_i" from 0 to 4 do {
-	hintSilent format["Equipping (%1) %2",_loadoutclass,_process];
+	//hintSilent format["Equipping (%1) %2",_loadoutclass,_process];
 	sleep 0.5 + random 1;
 	_process = _process + ".";
 };
-hint ""; 
+//hint ""; 
 
-missionNamespace setVariable [_loadoutclass,_classremaining - 1];
+if(_loadoutclass != "" && _classremaining >= 0) then{
+	missionNamespace setVariable [_loadoutclass,_classremaining - 1];
+};
 
 
 

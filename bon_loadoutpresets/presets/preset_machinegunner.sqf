@@ -11,8 +11,8 @@ _secondaryweapon = "US_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["100Rnd_556x45_BetaCMag",5],["SmokeShell",1],["IR_Strobe_Marker",1]]; 
-_ruckmags = [["100Rnd_556x45_BetaCMag",5],["PipeBomb",1]];
+_magazines = [["100Rnd_556x45_BetaCMag",5],["SmokeShell",1],["IR_Strobe_Marker",1],["HandGrenade_West",1]]; 
+_ruckmags = [["100Rnd_556x45_BetaCMag",5],["HandGrenade_West",1],["PipeBomb",1]];
 
 _ruckweaps = [];
 
@@ -28,7 +28,7 @@ _primaryweapon = "m240_scoped_EP1";
 _secondaryweapon = "";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
-_magazines = [["100Rnd_762x51_M240",5],["SmokeShell",1],["IR_Strobe_Marker",1]];
+_magazines = [["100Rnd_762x51_M240",5],["HandGrenade_West",1],["SmokeShell",1],["IR_Strobe_Marker",1]];
 
 _ruckmags = [];
 
@@ -47,7 +47,7 @@ _secondaryweapon = "";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["100Rnd_556x45_M249",5],["SmokeShell",1],["IR_Strobe_Marker",1]];
+_magazines = [["100Rnd_556x45_M249",5],["HandGrenade_West",1],["SmokeShell",1],["IR_Strobe_Marker",1]];
 
 _ruckmags = [];
 
@@ -66,7 +66,7 @@ _secondaryweapon = "";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["100Rnd_556x45_M249",5],["SmokeShell",1],["IR_Strobe_Marker",1]];
+_magazines = [["100Rnd_556x45_M249",5],["HandGrenade_West",1],["SmokeShell",1],["IR_Strobe_Marker",1]];
 
 _ruckmags = [];
 
@@ -83,14 +83,15 @@ _secondaryweapon = "";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["100Rnd_556x45_M249",5],["SmokeShell",1],["IR_Strobe_Marker",1]];
+_magazines = [["100Rnd_556x45_M249",5],["HandGrenade_West",1],["SmokeShell",1],["IR_Strobe_Marker",1]];
 
 _ruckmags = [];
 
 _ruckweaps = [];
 
 _preset5 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
-
+
+
 
 
 
@@ -103,7 +104,7 @@ _secondaryweapon = "";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["100Rnd_762x51_M240",5],["SmokeShell",1],["IR_Strobe_Marker",1]];
+_magazines = [["100Rnd_762x51_M240",5],["HandGrenade_West",1],["SmokeShell",1],["IR_Strobe_Marker",1]];
 
 _ruckmags = [];
 
@@ -122,7 +123,7 @@ _secondaryweapon = "";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["100Rnd_762x51_M240",5],["SmokeShell",1],["IR_Strobe_Marker",1]];
+_magazines = [["100Rnd_762x51_M240",5],["HandGrenade_West",1],["SmokeShell",1],["IR_Strobe_Marker",1]];
 
 _ruckmags = [];
 
@@ -130,7 +131,8 @@ _ruckweaps = [];
 
 _preset7 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
-
+
+
 
 
 _presetname = "PKM";
@@ -140,7 +142,7 @@ _secondaryweapon = "";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["100Rnd_762x54_PK",5],["SmokeShell",1],["IR_Strobe_Marker",1]];
+_magazines = [["100Rnd_762x54_PK",5],["HandGrenade_East",1],["SmokeShell",1],["IR_Strobe_Marker",1]];
 
 _ruckmags = [];
 
@@ -159,7 +161,7 @@ _secondaryweapon = "US_Backpack_EP1";
 
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
 
-_magazines = [["SmokeShell",1],["75Rnd_545x39_RPK",5],["IR_Strobe_Marker",1]];
+_magazines = [["SmokeShell",1],["75Rnd_545x39_RPK",5],["HandGrenade_East",1],["IR_Strobe_Marker",1]];
 
 _ruckmags = [["75Rnd_545x39_RPK",5],["PipeBomb",1]];
 
@@ -167,7 +169,8 @@ _ruckweaps = [];
 
 _preset9 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 
-
+
+
 
 
 
@@ -186,7 +189,7 @@ _presetname = "L110A1 AIM";
 _primaryweapon = "BAF_L110A1_Aim";
 _secondaryweapon = "";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
-_magazines = [["200Rnd_556x45_L110A1",5],["SmokeShell",1],["IR_Strobe_Marker",1]];
+_magazines = [["200Rnd_556x45_L110A1",5],["HandGrenade_West",1],["SmokeShell",1],["IR_Strobe_Marker",1]];
 _ruckmags = [];
 _ruckweaps = [];
 _preset_baf_1 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
@@ -197,7 +200,7 @@ _presetname = "L7A2 GPMG";
 _primaryweapon = "BAF_L7A2_GPMG";
 _secondaryweapon = "";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
-_magazines = [["100Rnd_762x51_M240",5],["SmokeShell",1],["IR_Strobe_Marker",1]];
+_magazines = [["100Rnd_762x51_M240",5],["HandGrenade_West",1],["SmokeShell",1],["IR_Strobe_Marker",1]];
 _ruckmags = [];
 _ruckweaps = [];
 _preset_baf_2 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
@@ -218,8 +221,8 @@ _presetname = "XM8 SAW + Ammo";
 _primaryweapon = "m8_SAW";
 _secondaryweapon = "US_Backpack_EP1";
 _items_sidearm = ["NVGoggles","ItemMap","ItemGPS","ItemCompass","ItemWatch","ItemRadio","Binocular"];
-_magazines = [["100Rnd_556x45_BetaCMag",5],["SmokeShell",1],["IR_Strobe_Marker",1]];
-_ruckmags = [["100Rnd_556x45_BetaCMag",5],["PipeBomb",1]];
+_magazines = [["100Rnd_556x45_BetaCMag",5],["HandGrenade_West",1],["SmokeShell",1],["IR_Strobe_Marker",1]];
+_ruckmags = [["100Rnd_556x45_BetaCMag",5],["HandGrenade_West",1],["PipeBomb",1]];
 _ruckweaps = [];
 _preset_pmc_1 = [_presetname,_presetclass,_primaryweapon,_secondaryweapon,_items_sidearm,_magazines,_ruckmags,_ruckweaps];
 

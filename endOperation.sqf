@@ -30,11 +30,11 @@ End_Operation = {
     hintSilent parseText format ["<t color='#00FF00' size='2.0'>RETURN TO BASE!</t>"];
 	tskExvillLZ setTaskState "SUCCEEDED";
 	missionNamespace setVariable ["tskExvillLZpv",4];
-	taskHint ["Exvill at LZ Xray", [0, 1, 0, 1], "taskDone"];
+	taskHint ["Exvill at LZ Xray", [0, 250, 0, 1], "taskDone"];
 	//_null=[objNull, objNull, tskExvillLZ, "SUCCEEDED"] execVM "CA\Modules\MP\data\scriptCommands\taskHint.sqf";
 	tskRTB setTaskState "ASSIGNED";
 	missionNamespace setVariable ["tskRTBpv",3];
-	taskHint ["Return To Base!", [0, 1, 0, 1], "taskCurrent"];
+	taskHint ["Return To Base!", [0, 250, 0, 1], "taskCurrent"];
 	//_null=[objNull, objNull, tskRTB, "ASSIGNED"] execVM "CA\Modules\MP\data\scriptCommands\taskHint.sqf";
 	player setCurrentTask tskRTB;
 	EndOperation=true;publicVariable "EndOperation";

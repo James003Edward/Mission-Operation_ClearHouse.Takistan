@@ -10,7 +10,6 @@ if(typename _this == "ARRAY") then{
 };
 
 
-
 presets = [];
 #include "presets\preset_rifleman.sqf"
 #include "presets\preset_grenadier.sqf"
@@ -19,8 +18,7 @@ presets = [];
 #include "presets\preset_antitank_maaws.sqf"
 #include "presets\preset_antitank_rpg.sqf"
 #include "presets\preset_antitank_javelin.sqf"
-
-
+#include "presets\preset_antitank_metis.sqf"
 
 
 _presetdlg = createDialog "PresetDialog";

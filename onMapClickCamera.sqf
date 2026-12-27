@@ -13,8 +13,6 @@ if (!isNil "sphere") then {deleteVehicle sphere};
 
 ShowCinemaborder false;
 
-enableRadio false;
-
 onMapSingleClick "onMapSingleClick ''; mappos = _pos; location = true";		
 waitUntil {sleep 1; (!visiblemap OR location OR !alive player)};
 	if (!location OR !alive player) exitWith {
@@ -64,6 +62,4 @@ titleText [format ["Press NumPad 0 To Return"],"plain down"];
 player cameraEffect ["terminate","back"];
 
 vehicle player switchCamera "INTERNAL";
-
-enableRadio true;
 /
